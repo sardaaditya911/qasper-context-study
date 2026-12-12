@@ -1,0 +1,204 @@
+{
+  "schema": "thesis-topic2-a01-r1",
+  "as_of": "2026-12-07",
+  "status": "OFFLINE_ONLY",
+  "execution_authorized": false,
+  "reference": "V3 section 3.10 as amended by A01-R1",
+  "template": {
+    "path": "config/study.template.json",
+    "sha256": "3d2f179b246fca3e5f00bad9b1f5682408104896098d9942674b6d8829a1d8e1"
+  },
+  "dataset": {
+    "name": "QASPER",
+    "release": "v0.3",
+    "development_split": "train",
+    "evaluation_split": "dev",
+    "dev_sha256": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+    "train_sha256": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+    "source": "https://allenai.org/data/qasper",
+    "attribution": "Dasigi et al. (2021), QASPER, CC BY 4.0. Filtered and restructured subset.",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "selection": {
+    "protocol": "qasper-long-v1",
+    "seed": 20261206,
+    "eligibility_rule": "long-text-v1-proposed (approved in section 17)",
+    "length_filter": "min(canonical, plain, markdown) > 4000",
+    "eligible_questions": 495,
+    "eligible_papers": 159,
+    "selected_questions": 200,
+    "selected_papers": 159,
+    "per_paper": [
+      1,
+      2
+    ],
+    "allocation": "Hamilton by canonical band then original format set. Traverse SHA-256 priorities with integral residual feasibility.",
+    "type_order": [
+      "extractive",
+      "free_form",
+      "yes_no",
+      "unanswerable",
+      "mixed"
+    ],
+    "canonical_band_order": [
+      "(4000,6000]",
+      "(6000,8000]",
+      "(8000,16000]",
+      "(16000,infinity)"
+    ],
+    "joint_quota": [
+      [
+        73,
+        13,
+        9,
+        8,
+        26
+      ],
+      [
+        28,
+        7,
+        3,
+        2,
+        13
+      ],
+      [
+        5,
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "pool_sha256": "d4e6ec57c803e6efb0ca6cb6b8dc8c563a904aebb9bb090edf9e0e89f390733f",
+    "manifest_order": "paper_id then question_id, ascending UTF-8",
+    "replacement_policy": "no substitutions or redrawing"
+  },
+  "inputs": {
+    "questions": {
+      "path": "data/eval/inputs/questions.jsonl",
+      "sha256": "b77e00f653fefdb294105c86f982870c67a2054a67f5720419a5e856a4b5cb49"
+    },
+    "papers": {
+      "path": "data/eval/inputs/papers.jsonl",
+      "sha256": "f6c66ad291e7756b2c4ba334dfcec231e6dbe8e23c10aaef9fb439c99fb9327c"
+    },
+    "selector_scope": "Question text plus its associated clean paper only. IDs for joins. Captions only for visuals.",
+    "generator_scope": "Question text and budgeted selected evidence only, with common instructions. Never pass raw QASPER, manifest, annotations, source IDs from annotation records or sampling labels."
+  },
+  "protected_evaluation_only": {
+    "manifest": {
+      "path": "data/eval/annotations/selection_manifest.json",
+      "sha256": "66bece201f526e1dae50dee7d765d4fedde28a68847559b0e237f73ac2d0af30"
+    },
+    "references": {
+      "path": "data/eval/annotations/evaluation_references.jsonl",
+      "sha256": "9b32fb43e667e05a3a1ce9520b5e4374fe4d491891ccd8f2b8e191329c4ef93d"
+    },
+    "source_positions": "Zero-based JSON pointers within the matching input paper. Each supported reference has one options list per distinct normalized evidence block. Ambiguities must be resolved before scoring."
+  },
+  "design": {
+    "unit": "paired question within one paper",
+    "evidence_caps_tokens": [
+      1000,
+      2000,
+      4000
+    ],
+    "tokens_per_k": 1000,
+    "shared_membership": "one frozen manifest for all systems and budgets",
+    "questions_per_system_per_tier": 200,
+    "additional_subset": false,
+    "system_a": {
+      "encoder": "BGE-M3",
+      "mode": "within-paper dense retrieval",
+      "chunk_tokens": 512,
+      "overlap_tokens": 64
+    },
+    "system_b": {
+      "mode": "hierarchical Markdown, deterministic lexical and structural ranking",
+      "title_overlap_in_score": false,
+      "tie_break": [
+        "source order",
+        "stable section ID"
+      ],
+      "proposed_score": "4H + B + T"
+    },
+    "controls": [
+      "paper",
+      "question",
+      "generator",
+      "prompt",
+      "decoding",
+      "output limit",
+      "evidence cap"
+    ],
+    "counting": {
+      "audit_model_lookup": "gpt-5.6-terra",
+      "tiktoken": "0.14.0",
+      "encoding": "o200k_base",
+      "audit_schema": "qasper-length-v1",
+      "cap_scope": "evidence only"
+    },
+    "planned": {
+      "generations": 1200,
+      "judge_assessments": 1200,
+      "paired_comparisons": 600,
+      "exclude_pilots_and_retries": true
+    }
+  },
+  "evaluation": {
+    "primary": "Official QASPER Answer F1",
+    "secondary": [
+      "Full-passage gold-evidence recall",
+      "Fractional evidence coverage"
+    ],
+    "judge": "One anonymised answer, question and qualifying text-supported alternatives with neutral passages, or explicit unanswerable reference. Never send worker metadata or IDs.",
+    "f1": "all original_answers, original order and content, including unsupported alternatives",
+    "passage_coverage": {
+      "population": "supported answerable questions",
+      "denominator_questions_per_condition": 188,
+      "unanswerable": "N/A",
+      "excluded_unanswerable_count": 12,
+      "policy": "For each question, deduplicate source positions within each complete qualifying reference. Compute recall against each set separately and take the maximum. No union across alternatives. Resolve ambiguous source locations before scoring."
+    },
+    "analysis": "Within-tier paired Markdown minus dense-RAG. Preserve papers and repeated measures when resampling.",
+    "human_audit": {
+      "required": false,
+      "status": "Both 19-case review and 40-question audit removed subject to supervisor confirmation"
+    },
+    "operational": [
+      "latency",
+      "token consumption",
+      "cost"
+    ],
+    "judge_required": true,
+    "judge_scope": "Every condition, blinded correctness and completeness 0-4, supplementary exploratory reporting. Calibration limitations must accompany scores.",
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 20261207,
+      "unit": "paper",
+      "interval": 0.95
+    },
+    "synthetic_calibration": false
+  },
+  "candidates": {
+    "generator": "gpt-5.6-terra",
+    "judge": "claude-sonnet-4-6",
+    "planning_ceiling_usd": 100
+  },
+  "pending": {
+    "supervisor_confirmation": "PENDING",
+    "institutional_ethics_status": "PENDING",
+    "step23_live_authorization": "PENDING",
+    "provider_entitlement_and_measured_pilot_cost": "PENDING",
+    "binding_criterion_on_assembled_evidence": "PENDING",
+    "V3_document_alignment": "PENDING"
+  },
+  "protocol": "config/evaluation.g2-j3.json"
+}

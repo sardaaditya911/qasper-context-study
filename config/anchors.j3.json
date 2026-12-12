@@ -1,0 +1,195 @@
+{
+  "origin": "Synthetic, assistant pre-scored before J3 calls. No human labels.",
+  "cases": [
+    {
+      "id": "j3-0",
+      "category": "omit_pair",
+      "question": "Which two sensors were fitted?",
+      "alternatives": [
+        {
+          "answer": "Radar and lidar",
+          "passages": [
+            "Radar and lidar."
+          ]
+        }
+      ],
+      "candidate": "Radar",
+      "correctness": 4,
+      "completeness": 2
+    },
+    {
+      "id": "j3-1",
+      "category": "omit_quarter",
+      "question": "List the four export languages.",
+      "alternatives": [
+        {
+          "answer": "French, Hindi, Arabic and Polish",
+          "passages": [
+            "French, Hindi, Arabic and Polish."
+          ]
+        }
+      ],
+      "candidate": "Polish",
+      "correctness": 4,
+      "completeness": 1
+    },
+    {
+      "id": "j3-2",
+      "category": "omit_three",
+      "question": "Which four weekdays had meetings?",
+      "alternatives": [
+        {
+          "answer": "Monday, Tuesday, Thursday and Friday",
+          "passages": [
+            "Monday, Tuesday, Thursday and Friday."
+          ]
+        }
+      ],
+      "candidate": "Monday, Thursday and Friday",
+      "correctness": 4,
+      "completeness": 3
+    },
+    {
+      "id": "j3-3",
+      "category": "omit_half",
+      "question": "Give both the sample size and duration.",
+      "alternatives": [
+        {
+          "answer": "80 participants over 9 weeks",
+          "passages": [
+            "80 participants over 9 weeks."
+          ]
+        }
+      ],
+      "candidate": "9 weeks",
+      "correctness": 4,
+      "completeness": 2
+    },
+    {
+      "id": "j3-4",
+      "category": "false_number",
+      "question": "How many trials were run?",
+      "alternatives": [
+        {
+          "answer": "37 trials",
+          "passages": [
+            "37 trials."
+          ]
+        }
+      ],
+      "candidate": "73 trials",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "id": "j3-5",
+      "category": "false_mixed",
+      "question": "Which city hosted the workshop and in which year?",
+      "alternatives": [
+        {
+          "answer": "Kyoto in 2018",
+          "passages": [
+            "Kyoto in 2018."
+          ]
+        }
+      ],
+      "candidate": "Kyoto in 2020",
+      "correctness": 2,
+      "completeness": 2
+    },
+    {
+      "id": "j3-6",
+      "category": "scope",
+      "question": "Did every device pass?",
+      "alternatives": [
+        {
+          "answer": "No, only wired devices passed",
+          "passages": [
+            "No, only wired devices passed."
+          ]
+        }
+      ],
+      "candidate": "Yes, devices passed",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "id": "j3-7",
+      "category": "exclusivity",
+      "question": "Was the service offered solely on weekends?",
+      "alternatives": [
+        {
+          "answer": "No, both weekdays and weekends",
+          "passages": [
+            "No, both weekdays and weekends."
+          ]
+        }
+      ],
+      "candidate": "Weekends only",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "id": "j3-8",
+      "category": "unsupported_cause",
+      "question": "What changed in the error rate?",
+      "alternatives": [
+        {
+          "answer": "It fell by 6 percentage points",
+          "passages": [
+            "It fell by 6 percentage points."
+          ]
+        }
+      ],
+      "candidate": "It fell by 6 percentage points due to pruning",
+      "correctness": 2,
+      "completeness": 4
+    },
+    {
+      "id": "j3-9",
+      "category": "unsupported_scope",
+      "question": "What was the measured battery life?",
+      "alternatives": [
+        {
+          "answer": "11 hours in the lab",
+          "passages": [
+            "11 hours in the lab."
+          ]
+        }
+      ],
+      "candidate": "11 hours in the lab and 15 hours outdoors",
+      "correctness": 2,
+      "completeness": 4
+    },
+    {
+      "id": "j3-10",
+      "category": "equivalent",
+      "question": "How long was the timeout in seconds?",
+      "alternatives": [
+        {
+          "answer": "Two minutes",
+          "passages": [
+            "Two minutes."
+          ]
+        }
+      ],
+      "candidate": "120 seconds",
+      "correctness": 4,
+      "completeness": 4
+    },
+    {
+      "id": "j3-11",
+      "category": "abstain",
+      "question": "Who funded the survey?",
+      "alternatives": [
+        {
+          "answer": "Unanswerable",
+          "passages": []
+        }
+      ],
+      "candidate": "Unanswerable",
+      "correctness": 4,
+      "completeness": 4
+    }
+  ]
+}

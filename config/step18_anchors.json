@@ -1,0 +1,124 @@
+{
+  "version": "step18-synthetic-v1",
+  "origin": "Assistant-authored synthetic items scored against the rubric before any provider call. Not independent human ratings. Never send categories or targets.",
+  "cases": [
+    {
+      "category": "correct",
+      "question": "Which three measures were recorded?",
+      "alternatives": [
+        {
+          "answer": "Precision, recall and runtime.",
+          "passages": [
+            "We recorded precision, recall and runtime."
+          ]
+        }
+      ],
+      "candidate": "Precision, recall and runtime.",
+      "correctness": 4,
+      "completeness": 4
+    },
+    {
+      "category": "paraphrase",
+      "question": "How long did training take?",
+      "alternatives": [
+        {
+          "answer": "12 hours",
+          "passages": [
+            "Training took 12 hours."
+          ]
+        }
+      ],
+      "candidate": "Half a day.",
+      "correctness": 4,
+      "completeness": 4
+    },
+    {
+      "category": "omission",
+      "question": "Which three measures were recorded?",
+      "alternatives": [
+        {
+          "answer": "Precision, recall and runtime.",
+          "passages": [
+            "We recorded precision, recall and runtime."
+          ]
+        }
+      ],
+      "candidate": "Precision and recall.",
+      "correctness": 4,
+      "completeness": 2
+    },
+    {
+      "category": "numerical_error",
+      "question": "How long did training take?",
+      "alternatives": [
+        {
+          "answer": "12 hours",
+          "passages": [
+            "Training took 12 hours."
+          ]
+        }
+      ],
+      "candidate": "120 hours.",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "category": "contradiction",
+      "question": "Was the test set used for fitting?",
+      "alternatives": [
+        {
+          "answer": "No",
+          "passages": [
+            "The test set was never used to fit the model."
+          ]
+        }
+      ],
+      "candidate": "Yes",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "category": "appropriate_abstention",
+      "question": "Which GPU was used?",
+      "alternatives": [
+        {
+          "answer": "Unanswerable",
+          "passages": []
+        }
+      ],
+      "candidate": "Unanswerable",
+      "correctness": 4,
+      "completeness": 4
+    },
+    {
+      "category": "inappropriate_abstention",
+      "question": "How long did training take?",
+      "alternatives": [
+        {
+          "answer": "12 hours",
+          "passages": [
+            "Training took 12 hours."
+          ]
+        }
+      ],
+      "candidate": "Unanswerable",
+      "correctness": 0,
+      "completeness": 0
+    },
+    {
+      "category": "unsupported_addition",
+      "question": "How long did training take?",
+      "alternatives": [
+        {
+          "answer": "12 hours",
+          "passages": [
+            "Training took 12 hours."
+          ]
+        }
+      ],
+      "candidate": "12 hours using eight GPUs.",
+      "correctness": 2,
+      "completeness": 4
+    }
+  ]
+}

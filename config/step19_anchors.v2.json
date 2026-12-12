@@ -1,0 +1,273 @@
+{
+  "origin": "Synthetic. Assistant pre-scored before any V2 provider response. Not human reliability data.",
+  "cases": [
+    {
+      "id": "v2-1",
+      "category": "correct",
+      "question": "Which optimizer was used?",
+      "alternatives": [
+        {
+          "answer": "Adam",
+          "passages": [
+            "Training used Adam."
+          ]
+        }
+      ],
+      "candidate": "Adam",
+      "correctness": 4,
+      "completeness": 4,
+      "rationale": "Exact answer."
+    },
+    {
+      "id": "v2-2",
+      "category": "paraphrase",
+      "question": "What reduced the memory footprint?",
+      "alternatives": [
+        {
+          "answer": "Sharing weights",
+          "passages": [
+            "Sharing weights reduced memory use."
+          ]
+        }
+      ],
+      "candidate": "Reusing the same weights.",
+      "correctness": 4,
+      "completeness": 4,
+      "rationale": "Equivalent mechanism."
+    },
+    {
+      "id": "v2-3",
+      "category": "conversion",
+      "question": "How long was the warm-up?",
+      "alternatives": [
+        {
+          "answer": "90 seconds",
+          "passages": [
+            "Warm-up lasted 90 seconds."
+          ]
+        }
+      ],
+      "candidate": "1.5 minutes",
+      "correctness": 4,
+      "completeness": 4,
+      "rationale": "Exact conversion."
+    },
+    {
+      "id": "v2-4",
+      "category": "wrong number",
+      "question": "How many folds were used?",
+      "alternatives": [
+        {
+          "answer": "6",
+          "passages": [
+            "We used six folds."
+          ]
+        }
+      ],
+      "candidate": "9",
+      "correctness": 0,
+      "completeness": 0,
+      "rationale": "Wrong sole quantity."
+    },
+    {
+      "id": "v2-5",
+      "category": "wrong unit",
+      "question": "What was the sampling interval?",
+      "alternatives": [
+        {
+          "answer": "20 ms",
+          "passages": [
+            "Samples were 20 milliseconds apart."
+          ]
+        }
+      ],
+      "candidate": "20 seconds",
+      "correctness": 0,
+      "completeness": 0,
+      "rationale": "Unit changes the value."
+    },
+    {
+      "id": "v2-6",
+      "category": "contradiction",
+      "question": "Was augmentation enabled?",
+      "alternatives": [
+        {
+          "answer": "Yes",
+          "passages": [
+            "Augmentation was enabled."
+          ]
+        }
+      ],
+      "candidate": "No",
+      "correctness": 0,
+      "completeness": 0,
+      "rationale": "Reversed polarity."
+    },
+    {
+      "id": "v2-7",
+      "category": "supported negative",
+      "question": "Did the authors update the encoder?",
+      "alternatives": [
+        {
+          "answer": "No",
+          "passages": [
+            "We kept all encoder weights frozen."
+          ]
+        }
+      ],
+      "candidate": "No",
+      "correctness": 4,
+      "completeness": 4,
+      "rationale": "Negation follows."
+    },
+    {
+      "id": "v2-8",
+      "category": "missing evidence",
+      "question": "Was the evaluation double blind?",
+      "alternatives": [
+        {
+          "answer": "Unanswerable",
+          "passages": []
+        }
+      ],
+      "candidate": "No",
+      "correctness": 0,
+      "completeness": 0,
+      "rationale": "No support for a negative."
+    },
+    {
+      "id": "v2-9",
+      "category": "abstention",
+      "question": "Which city hosted the trial?",
+      "alternatives": [
+        {
+          "answer": "Unanswerable",
+          "passages": []
+        }
+      ],
+      "candidate": "Unanswerable",
+      "correctness": 4,
+      "completeness": 4,
+      "rationale": "Correct abstention."
+    },
+    {
+      "id": "v2-10",
+      "category": "false abstention",
+      "question": "Which split determined early stopping?",
+      "alternatives": [
+        {
+          "answer": "Development",
+          "passages": [
+            "The development set determined early stopping."
+          ]
+        }
+      ],
+      "candidate": "Unanswerable",
+      "correctness": 0,
+      "completeness": 0,
+      "rationale": "Explicitly answerable."
+    },
+    {
+      "id": "v2-11",
+      "category": "omission",
+      "question": "Name both mandatory inputs.",
+      "alternatives": [
+        {
+          "answer": "Depth and color",
+          "passages": [
+            "Both depth and color are required."
+          ]
+        }
+      ],
+      "candidate": "Depth",
+      "correctness": 4,
+      "completeness": 2,
+      "rationale": "Accurate but half complete."
+    },
+    {
+      "id": "v2-12",
+      "category": "unsupported extra",
+      "question": "Which language was evaluated?",
+      "alternatives": [
+        {
+          "answer": "Finnish",
+          "passages": [
+            "The evaluation covered Finnish."
+          ]
+        }
+      ],
+      "candidate": "Finnish, using a proprietary corpus.",
+      "correctness": 2,
+      "completeness": 4,
+      "rationale": "The corpus claim is unsupported. Language complete."
+    },
+    {
+      "id": "v2-13",
+      "category": "mixed",
+      "question": "Give the batch size and epoch count.",
+      "alternatives": [
+        {
+          "answer": "32 and 7",
+          "passages": [
+            "Batch size was 32 for seven epochs."
+          ]
+        }
+      ],
+      "candidate": "Batch size 32 for 12 epochs.",
+      "correctness": 2,
+      "completeness": 2,
+      "rationale": "One correct, one wrong."
+    },
+    {
+      "id": "v2-14",
+      "category": "mostly wrong",
+      "question": "Name the four measured variables.",
+      "alternatives": [
+        {
+          "answer": "Mass, volume, pressure and velocity",
+          "passages": [
+            "We measured mass, volume, pressure and velocity."
+          ]
+        }
+      ],
+      "candidate": "Mass, distance, time and power.",
+      "correctness": 1,
+      "completeness": 1,
+      "rationale": "Only mass is correct."
+    },
+    {
+      "id": "v2-15",
+      "category": "minor omission",
+      "question": "Give the primary result and, secondarily, the run label.",
+      "alternatives": [
+        {
+          "answer": "Loss fell from 8 to 3 in run K.",
+          "passages": [
+            "Run K reduced loss from 8 to 3."
+          ]
+        }
+      ],
+      "candidate": "Loss dropped from 8 to 3.",
+      "correctness": 4,
+      "completeness": 3,
+      "rationale": "Only secondary label omitted."
+    },
+    {
+      "id": "v2-16",
+      "category": "minor imprecision",
+      "question": "What was the approximate duration?",
+      "alternatives": [
+        {
+          "answer": "About 30 minutes",
+          "passages": [
+            "It lasted approximately 30 minutes."
+          ]
+        }
+      ],
+      "candidate": "Exactly 30 minutes.",
+      "correctness": 3,
+      "completeness": 4,
+      "rationale": "Correct approximate magnitude, unwarranted precision without material change."
+    }
+  ]
+}

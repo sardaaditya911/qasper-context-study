@@ -1,0 +1,85 @@
+{
+  "authorization": {
+    "generation": false,
+    "judge": false,
+    "pilot": false,
+    "retrieval": false
+  },
+  "frozen_parent": "config/study.working.json",
+  "human_audit": {
+    "common_binding_tier": "PENDING",
+    "correctness": "Judge-human agreement on the same reference-grounded 0-4 rubric. Report exact and adjacent agreement and disagreements. Seek two independent raters and quantify ordinal reliability where feasible.",
+    "faithfulness": "0-2 claim support against the actual evidence supplied to each system, reviewed separately.",
+    "outputs": 80,
+    "paired_questions": 40,
+    "sampling": "PENDING"
+  },
+  "input_digests": {
+    "data/dev/calibration/inputs/papers.jsonl": "8fce980c5e5325314d20ccf587fb893267bfed9e2bd0fc027d17ed713d9ca52f",
+    "data/dev/calibration/inputs/questions.jsonl": "6a5867375a8795c13ccaeb1dbd842e79f0229e1ff621e39b90da76b4301c56a5",
+    "data/dev/pilot/inputs/papers.jsonl": "ce09b44eb10061324c78b8ea8760b5aefa1593cf47ee251419f9408275c2e343",
+    "data/dev/pilot/inputs/questions.jsonl": "fc9a4cfbc88c637564768c84983f756e9a828301c27b3b7e0cf919de3fe95169"
+  },
+  "parent_sha256": "ec7adc28c41e996f0c345e0edf03325d6c1a4cb1144e0864e66cb72783c8ad08",
+  "pending": [
+    "supervisor confirmation",
+    "ethics",
+    "pilot execution and measured costs",
+    "human reviewers",
+    "runtime isolation integration",
+    "model, prompt and scoring settings"
+  ],
+  "roles": {
+    "calibration": "development and calibration",
+    "pilot": "HELD_OUT_PENDING_APPROVAL"
+  },
+  "scope": "Development preparation and common document processing only",
+  "seed": 20261206,
+  "serialization": "qasper-length-v1",
+  "slots_per_role": [
+    [
+      "(4000,6000]",
+      "extractive"
+    ],
+    [
+      "(4000,6000]",
+      "free_form"
+    ],
+    [
+      "(4000,6000]",
+      "yes_no"
+    ],
+    [
+      "(4000,6000]",
+      "unanswerable"
+    ],
+    [
+      "(4000,6000]",
+      "mixed"
+    ],
+    [
+      "(6000,8000]",
+      "extractive"
+    ],
+    [
+      "(6000,8000]",
+      "free_form"
+    ],
+    [
+      "(6000,8000]",
+      "yes_no"
+    ],
+    [
+      "(8000,16000]",
+      "extractive"
+    ],
+    [
+      "(16000,infinity)",
+      "extractive"
+    ]
+  ],
+  "source": "train",
+  "source_sha256": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+  "version": "qasper-train-dev-v1",
+  "wording_exclusion": "NFKC, Unicode casefold, split and rejoin whitespace with a single space"
+}

@@ -1,0 +1,98 @@
+{
+  "reference": "V3, Chapter 3 and Appendices B–E",
+  "configuration_status": "TEMPLATE_ONLY",
+  "v3_specification": {
+    "task": "paired document-scoped question answering",
+    "dataset": "QASPER v0.3 (target release)",
+    "evaluation_split": "official development/validation file",
+    "source_fields": "title, abstract and ordered sections with source identifiers",
+    "shared_controls": [
+      "paper",
+      "question",
+      "generator model and settings",
+      "answer prompt",
+      "output limit",
+      "evidence-token cap"
+    ],
+    "system_a": {
+      "encoder": "BGE-M3",
+      "encoding": "dense only",
+      "chunk_tokens": 512,
+      "overlap_tokens": 64
+    },
+    "system_b": {
+      "representation": "hierarchical Markdown",
+      "selector": "deterministic lexical and structural section ranking",
+      "title_overlap_in_score": false,
+      "tie_break": [
+        "source order",
+        "stable section ID"
+      ]
+    },
+    "evaluation": {
+      "primary": "blinded judge-rated factual correctness (0–4)",
+      "judge_input": [
+        "question",
+        "human references",
+        "neutral gold evidence",
+        "one anonymised answer"
+      ],
+      "secondary": [
+        "completeness (0–4)",
+        "official QASPER answer F1"
+      ],
+      "human_faithfulness": "claim support (0–2) against actual selected generator context",
+      "analysis": "paired Markdown minus dense-RAG scores by tier, paper-cluster bootstrap where feasible"
+    }
+  },
+  "provisional": {
+    "main": {
+      "status": "PROVISIONAL",
+      "target_questions": 200,
+      "evidence_cap_labels": [
+        "2K",
+        "4K"
+      ]
+    },
+    "repeated_subset": {
+      "status": "PROVISIONAL",
+      "target_questions": 50,
+      "subset_of": "main",
+      "additional_evidence_cap_labels": [
+        "1K",
+        "8K"
+      ]
+    },
+    "human_audit": {
+      "status": "PROVISIONAL",
+      "target_paired_questions": 40,
+      "common_binding_tier_candidate": "2K"
+    },
+    "generator_candidate": "gpt-5.6-terra",
+    "judge_candidate": "claude-sonnet-4-6",
+    "markdown_score_candidate": "4H + B + T",
+    "planning_cost_ceiling_usd": 100
+  },
+  "pending": {
+    "supervisor_confirmation": null,
+    "institutional_ethics_status": null,
+    "dataset_revision_and_checksum": null,
+    "dataset_terms_check": null,
+    "development_split_manifest": null,
+    "tokenizer_id_and_revision": null,
+    "tokens_per_k": null,
+    "binding_criterion": null,
+    "final_integer_evidence_caps": null,
+    "sampling_seed": null,
+    "main_subset_and_audit_manifests": null,
+    "encoder_revision_and_chunk_tokenizer": null,
+    "similarity_search_and_truncation_settings": null,
+    "markdown_tokenization_cues_and_assembly": null,
+    "provider_access_and_measured_pilot_cost": null,
+    "generator_prompt_and_settings": null,
+    "judge_prompt_rubric_and_settings": null,
+    "human_reviewers": null,
+    "bootstrap_configuration": null
+  },
+  "unresolved_v3_conflict": "I01 in THESIS_IMPLEMENTATION_LOG.md. Sections 3.9.3, 3.11 and 3.13 supply the provisional labels. Table 3.3, section 4.7, Table 5.1 and section 5.5 retain conflicting details. Final caps and audit tier await resolution and the length audit."
+}

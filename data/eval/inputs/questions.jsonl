@@ -1,0 +1,200 @@
+{"paper_id":"1503.00841","question":"What are the three regularization terms?","question_id":"6becff2967fe7c5256fe0b00231765be5b9db9f1"}
+{"paper_id":"1601.02403","question":"Do they report results only on English data?","question_id":"2cd37743bcc7ea3bd405ce6d91e79e5339d7642e"}
+{"paper_id":"1603.01514","question":"What does an individual model consist of?","question_id":"50cc6c5f2dcf5fb87b56007f6a825fa7c90b64ed"}
+{"paper_id":"1604.00400","question":"What manual Pyramid scores are used?","question_id":"74e866137b3452ec50fb6feaf5753c8637459e62"}
+{"paper_id":"1604.00727","question":"Do the authors also try the model on other datasets?","question_id":"784ce5a983c5f2cc95a2c60ce66f2a8a50f3636f"}
+{"paper_id":"1608.01084","question":"Did they only experiment with one language pair?","question_id":"1f07e837574519f2b696f3d6fa3230af0b931e5d"}
+{"paper_id":"1608.06757","question":"what standard dataset were used?","question_id":"8eefa116e3c3d3db751423cc4095d1c4153d3a5f"}
+{"paper_id":"1608.08188","question":"What is the model architecture used?","question_id":"ecd5770cf8cb12cb34285e26ab834301c17c53e1"}
+{"paper_id":"1609.00425","question":"What predictive model do they build?","question_id":"a87a009c242d57c51fc94fe312af5e02070f898b"}
+{"paper_id":"1609.00559","question":"What embedding techniques are explored in the paper?","question_id":"8b3d3953454c88bde88181897a7a2c0c8dd87e23"}
+{"paper_id":"1610.00956","question":"How do they show there is space for further improvement?","question_id":"e5bc73974c79d96eee2b688e578a9de1d0eb38fd"}
+{"paper_id":"1610.08815","question":"What are the state of the art models?","question_id":"3a6e843c6c81244c14730295cfb8b865cd7ede46"}
+{"paper_id":"1611.01576","question":"What pooling function is used?","question_id":"a130306c6662ff489df13fb3f8faa7cba8c52a21"}
+{"paper_id":"1611.02988","question":"Which Facebook pages did they look at?","question_id":"de53af4eddbc30c808d90b8a11a29217d377569e"}
+{"paper_id":"1611.03599","question":"What are the baselines?","question_id":"d3093062aebff475b4deab90815004051e802aa6"}
+{"paper_id":"1611.04798","question":"Does their framework automatically optimize for hyperparameters?","question_id":"de0b650022ad8693465242ded169313419eed7d9"}
+{"paper_id":"1611.08661","question":"What datasets are used to evaluate this paper?","question_id":"b36f867fcda5ad62c46d23513369337352aa01d2"}
+{"paper_id":"1612.02482","question":"By how much do they improve the efficacy of the attention mechanism?","question_id":"44497509fdf5e87cff05cdcbe254fbd288d857ad"}
+{"paper_id":"1612.08205","question":"How many users do they look at?","question_id":"692c9c5d9ff9cd3e0ce8b5e4fa68dda9bd23dec1"}
+{"paper_id":"1701.02962","question":"What dataset do they use to evaluate their method?","question_id":"2fbb6322e485e7743ec3fb4bb02d44bf4b5ea8a6"}
+{"paper_id":"1701.05574","question":"What kind of stylistic features are obtained?","question_id":"22732cb9476e521452bf0538f3fdb94cf3867651"}
+{"paper_id":"1701.05574","question":"What traditional linguistics features did they use?","question_id":"4e748cb2b5e74d905d9b24b53be6cfdf326e8054"}
+{"paper_id":"1702.03342","question":"which neural embedding model works better?","question_id":"2a6003a74d051d0ebbe62e8883533a5f5e55078b"}
+{"paper_id":"1703.07090","question":"how small of a dataset did they train on?","question_id":"8060a773f6a136944f7b59758d08cc6f2a59693b"}
+{"paper_id":"1703.07476","question":"What datasets are used to assess the performance of the system?","question_id":"01e2d10178347d177519f792f86f25575106ddc7"}
+{"paper_id":"1703.10344","question":"What baseline model is used?","question_id":"2ee715c7c6289669f11a79743a6b2b696073805d"}
+{"paper_id":"1704.04452","question":"What type of evaluation is proposed for this task?","question_id":"1522ccedbb1f668958f24cca070f640274bc2549"}
+{"paper_id":"1704.04452","question":"What baseline system is proposed?","question_id":"97466a37525536086ed5d6e5ed143df085682318"}
+{"paper_id":"1704.06194","question":"What they use in their propsoed framework?","question_id":"d3aa0449708cc861a51551b128d73e11d62207d2"}
+{"paper_id":"1705.01214","question":"What datasets are used?","question_id":"3e432d71512ffbd790a482c716e7079ee78ce732"}
+{"paper_id":"1705.01214","question":"What is the state of the art described in the paper?","question_id":"dd76130ec5fac477123fe8880472d03fbafddef6"}
+{"paper_id":"1705.04153","question":"What tasks do they experiment with?","question_id":"ef396a34436072cb3c40b0c9bc9179fee4a168ae"}
+{"paper_id":"1706.00139","question":"What is the difference of the proposed model with a standard RNN encoder-decoder?","question_id":"981fd79dd69581659cb1d4e2b29178e82681eb4d"}
+{"paper_id":"1706.01678","question":"Which evaluation methods are used?","question_id":"e8f969ffd637b82d04d3be28c51f0f3ca6b3883e"}
+{"paper_id":"1706.01875","question":"What was their system's performance?","question_id":"bdf93053b1b9b0a21f77ed370cf4d5a10df70e3e"}
+{"paper_id":"1706.01875","question":"What classifier did they use?","question_id":"dcc1115aeaf87118736e86f3e3eb85bf5541281c"}
+{"paper_id":"1708.01464","question":"how is model compactness measured?","question_id":"113d791df6fcfc9cecfb7b1bebaf32cc2e4402ab"}
+{"paper_id":"1709.10367","question":"What hierarchical modelling approach is used?","question_id":"2dbf6fe095cd879a9bf40f110b7b72c8bdde9475"}
+{"paper_id":"1709.10367","question":"What experiments are used to demonstrate the benefits of this approach?","question_id":"777217e025132ddc173cf33747ee590628a8f62f"}
+{"paper_id":"1710.03348","question":"What datasets are used?","question_id":"91e326fde8b0a538bc34d419541b5990d8aae14b"}
+{"paper_id":"1710.04203","question":"How do they compare lexicons?","question_id":"c09a92e25e6a81369fcc4ae6045491f2690ccc10"}
+{"paper_id":"1710.07960","question":"How do they deal with unknown distribution senses?","question_id":"5e324846a99a5573cd2e843d1657e87f4eb22fa6"}
+{"paper_id":"1712.00991","question":"What is the average length of the sentences?","question_id":"e025061e199b121f2ac8f3d9637d9bf987d65cd5"}
+{"paper_id":"1712.00991","question":"What evaluation metrics are looked at for classification tasks?","question_id":"fb3d30d59ed49e87f63d3735b876d45c4c6b8939"}
+{"paper_id":"1712.05608","question":"Which classification algorithm do they use for s2sL?","question_id":"b21bc09193699dc9cfad523f3d5542b0b2ff1b8e"}
+{"paper_id":"1801.06482","question":"What cyberbulling topics did they address?","question_id":"7e38e0279a620d3df05ab9b5e2795044f18d4471"}
+{"paper_id":"1801.10293","question":"How do they score phrasal compositionality?","question_id":"74b4779de437c697fe702e51f23e2b0538b0f631"}
+{"paper_id":"1802.00396","question":"What does a node in the network approach repesent?","question_id":"003d6f9722ddc2ee13e879fefafc315fb8e87cb9"}
+{"paper_id":"1802.00396","question":"Which dataset do they use?","question_id":"c88a846197b72d25e04ec55f00ee3e72f655504c"}
+{"paper_id":"1802.06024","question":"In what way does LiLi imitate how humans acquire knowledge and perform inference during an interactive conversation?","question_id":"a7d020120a45c39bee624f65443e09b895c10533"}
+{"paper_id":"1802.07862","question":"Do they inspect their model to see if their model learned to associate image parts with words related to entities?","question_id":"7cd22ca9e107d2b13a7cc94252aaa9007976b338"}
+{"paper_id":"1802.07862","question":"Does their NER model learn NER from both text and images?","question_id":"adbf33c6144b2f5c40d0c6a328a92687a476f371"}
+{"paper_id":"1803.05223","question":"what is the size of their dataset?","question_id":"2eb9280d72cde9de3aabbed993009a98a5fe0990"}
+{"paper_id":"1803.05223","question":"how was the data collected?","question_id":"84bad9a821917cb96584cf5383c6d2a035358d7c"}
+{"paper_id":"1804.00720","question":"Is it possible to convert a cloze-style questions to a naturally-looking questions?","question_id":"63c3550c6fb42f41a0c93133e9fca12ac00df9b3"}
+{"paper_id":"1804.05918","question":"How much does this model improve state-of-the-art?","question_id":"bd5bd1765362c2d972a762ca12675108754aa437"}
+{"paper_id":"1804.07789","question":"What metrics are used for evaluation?","question_id":"c2e475adeddcdc4d637ef0d4f5065b6a9b299827"}
+{"paper_id":"1804.07789","question":"Do they use pretrained embeddings?","question_id":"cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5"}
+{"paper_id":"1805.04508","question":"What criteria are used to select the 8,640 English sentences?","question_id":"0f12dc077fe8e5b95ca9163cea1dd17195c96929"}
+{"paper_id":"1805.06966","question":"by how much did nus outperform abus?","question_id":"7006c66a15477b917656f435d66f63760d33a304"}
+{"paper_id":"1805.07133","question":"what was the baseline?","question_id":"e35a7f9513ff1cc0f0520f1d4ad9168a47dc18bb"}
+{"paper_id":"1806.03125","question":"Which dataset has been used in this work?","question_id":"440faf8d0af8291d324977ad0f68c8d661fe365e"}
+{"paper_id":"1806.05504","question":"Why are current ELS's not sufficiently effective?","question_id":"ef7212075e80bf35b7889dc8dd52fcbae0d1400a"}
+{"paper_id":"1807.07279","question":"What experiments do they use to quantify the extent of interpretability?","question_id":"17a1eff7993c47c54eddc7344e7454fbe64191cd"}
+{"paper_id":"1808.03738","question":"Where does the ancient Chinese dataset come from?","question_id":"b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72"}
+{"paper_id":"1808.09029","question":"what data did they use?","question_id":"7bd6a6ec230e1efb27d691762cc0674237dc7967"}
+{"paper_id":"1808.09111","question":"What is the invertibility condition?","question_id":"887c6727e9f25ade61b4853a869fe712fe0b703d"}
+{"paper_id":"1809.00530","question":"What are the baseline methods?","question_id":"5b7a4994bfdbf8882f391adf1cd2218dbc2255a0"}
+{"paper_id":"1809.00540","question":"What are the sources of the datasets?","question_id":"2c78993524ca62bf1f525b60f2220a374d0e3535"}
+{"paper_id":"1809.01202","question":"What types of social media did they consider?","question_id":"a4d115220438c0ded06a91ad62337061389a6747"}
+{"paper_id":"1809.02279","question":"Which datasets were used?","question_id":"01209a3bead7c87bcdc628be2a5a26b41abde9d1"}
+{"paper_id":"1809.02279","question":"What were the baselines?","question_id":"f7d0fa52017a642a9f70091a252857fccca31f12"}
+{"paper_id":"1809.03449","question":"Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?","question_id":"52f9cd05d8312ae3c7a43689804bac63f7cac34b"}
+{"paper_id":"1809.03449","question":"What type of model is KAR?","question_id":"d64383e39357bd4177b49c02eb48e12ba7ffd4fb"}
+{"paper_id":"1809.04267","question":"Where is a question generation model used?","question_id":"d9b6c61fc6d29ad399d27b931b6cb7b1117b314a"}
+{"paper_id":"1809.06537","question":"what is the size of the real-world civil case dataset?","question_id":"06cc8fcafc0880cf69a2514bb7341642b9833041"}
+{"paper_id":"1809.06537","question":"what evaluation metrics are reported?","question_id":"d9412dda3279729e95fcb35cbed09e61577a896e"}
+{"paper_id":"1810.04635","question":"Do they use datasets with transcribed text or do they determine text from the audio?","question_id":"9de2f73a3db0c695e5e0f5a3d791fdc370b1df6e"}
+{"paper_id":"1810.04635","question":"By how much does their model outperform the state of the art results?","question_id":"e0122fc7b0143d5cbcda2120be87a012fb987627"}
+{"paper_id":"1810.05241","question":"What does the TextWorld ACG dataset contain?","question_id":"b2ecfd5480a2a4be98730e2d646dfb84daedab17"}
+{"paper_id":"1810.12091","question":"what are the existing approaches?","question_id":"9b4dc790e4ff49562992aae4fad3a38621fadd8b"}
+{"paper_id":"1810.12196","question":"Where are the hotel reviews from?","question_id":"18942ab8c365955da3fd8fc901dfb1a3b65c1be1"}
+{"paper_id":"1811.00147","question":"Is fine-tuning required to incorporate these embeddings into existing models?","question_id":"b06512c17d99f9339ffdab12cedbc63501ff527e"}
+{"paper_id":"1811.00147","question":"How are meaningful chains in the graph selected?","question_id":"fd8e23947095fe2230ffe1a478945829b09c8c95"}
+{"paper_id":"1811.05711","question":"Which text embedding methodologies are used?","question_id":"0689904db9b00a814e3109fb1698086370a28fa2"}
+{"paper_id":"1811.08603","question":"How effective is their NCEL approach overall?","question_id":"114934e1a1e818630ff33ac5c4cd4be6c6f75bb2"}
+{"paper_id":"1901.01010","question":"What kind of model do they use?","question_id":"12f7fac818f0006cf33269c9eafd41bbb8979a48"}
+{"paper_id":"1901.01010","question":"Which is more useful, visual or textual features?","question_id":"23e2971c962bb6486bc0a66ff04242170dd22a1d"}
+{"paper_id":"1901.08079","question":"What machine learning and deep learning methods are used for RQE?","question_id":"d98847340e46ffe381992f1a594e75d3fb8d385e"}
+{"paper_id":"1902.09243","question":"Why masking words in the decoder is helpful?","question_id":"c1c44fd96c3fa6e16949ae8fa453e511c6435c68"}
+{"paper_id":"1903.03530","question":"What labels do they create on their dataset?","question_id":"73a7acf33b26f5e9475ee975ba00d14fd06f170f"}
+{"paper_id":"1903.11283","question":"What error types is their model more reliable for?","question_id":"62ea141d0fb342dfb97c69b49d1c978665b93b3c"}
+{"paper_id":"1903.11437","question":"what dataset is used?","question_id":"565189b672efee01d22f4fc6b73cd5287b2ee72c"}
+{"paper_id":"1905.07791","question":"Is an instance a sentence or an IE tuple?","question_id":"06b5272774ec43ee5facfa7111033386f06cf448"}
+{"paper_id":"1905.10851","question":"What aspects of discussion are relevant to instructor intervention, according to the attention mechanism?","question_id":"49eb52b3ec0647e165a5e41488088c80a20cc78f"}
+{"paper_id":"1905.10851","question":"Do they report results only on English data?","question_id":"ce6a3ca102a5ee62e86fc7def3b20b1f10d1eb25"}
+{"paper_id":"1905.11268","question":"What is a semicharacter architecture?","question_id":"2c59528b6bc5b5dc28a7b69b33594b274908cca6"}
+{"paper_id":"1906.00346","question":"Is the G-BERT model useful beyond the task considered?","question_id":"c4628d965983934d7a2a9797a2de6a411629d5bc"}
+{"paper_id":"1906.00790","question":"How is the dataset of hashtags sourced?","question_id":"60ce4868af45753c9e124e64e518c32376f12694"}
+{"paper_id":"1906.01040","question":"Are humans and machine learning systems fooled by the same kinds of illusions?","question_id":"27cf16bc9ef71761b9df6217f00f39f21130ce15"}
+{"paper_id":"1906.07662","question":"How successful are the approaches used to solve word segmentation in Vietnamese?","question_id":"70a1b0f9f26f1b82c14783f1b76dfb5400444aa4"}
+{"paper_id":"1906.07662","question":"Why challenges does word segmentation in Vietnamese pose?","question_id":"fe2666ace293b4bfac3182db6d0c6f03ea799277"}
+{"paper_id":"1907.01468","question":"What background do they have?","question_id":"975e60535724f4149c7488699a199ba2920a062c"}
+{"paper_id":"1907.03060","question":"what was the baseline?","question_id":"761de1610e934189850e8fda707dc5239dd58092"}
+{"paper_id":"1907.06292","question":"What is the size of this dataset?","question_id":"869feb7f47606105005efdb6bea1c549824baea0"}
+{"paper_id":"1908.01294","question":"Which deep learning architecture do they use for sentence segmentation?","question_id":"f697d00a82750b14376fe20a5a2b249e98bebe9b"}
+{"paper_id":"1908.04042","question":"what dataset was used?","question_id":"79413ff5d98957c31866f22179283902650b5bb6"}
+{"paper_id":"1908.05441","question":"How was the dataset collected?","question_id":"3321d8d0e190d25958e5bfe0f3438b5c2ba80fd1"}
+{"paper_id":"1908.05828","question":"What is the best model?","question_id":"567dc9bad8428ea9a2658c88203a0ed0f8da0dc3"}
+{"paper_id":"1908.06264","question":"what were the baselines?","question_id":"0af16b164db20d8569df4ce688d5a62c861ace0b"}
+{"paper_id":"1908.06264","question":"What labels does the dataset have?","question_id":"dd09db5eb321083dba16c2550676e60682f9a0cd"}
+{"paper_id":"1908.06267","question":"Which component has the greatest impact on performance?","question_id":"545e92833b0ad4ba32eac5997edecf97a366a244"}
+{"paper_id":"1908.07195","question":"Is the discriminator's reward made available at each step to the generator?","question_id":"c262d3d1c5a8b6fef6b594d5eee86bc2b09e3baf"}
+{"paper_id":"1908.08345","question":"What are the datasets used for evaluation?","question_id":"53014cfb506f6fffb22577bf580ae6f4d5317ce5"}
+{"paper_id":"1908.08717","question":"What are four major corpora of French broadcast?","question_id":"2da4c3679111dd92a1d0869dae353ebe5989dfd2"}
+{"paper_id":"1908.09246","question":"What alternative to Gibbs sampling is used?","question_id":"15e481e668114e4afe0c78eefb716ffe1646b494"}
+{"paper_id":"1908.10084","question":"What transfer learning tasks are evaluated?","question_id":"4944cd597b836b62616a4e37c045ce48de8c82ca"}
+{"paper_id":"1908.10084","question":"How much time takes its training?","question_id":"7f207549c75f5c4388efc15ed28822672b845663"}
+{"paper_id":"1909.00015","question":"What tasks are used for evaluation?","question_id":"5c5aeee83ea3b34f5936404f5855ccb9869356c1"}
+{"paper_id":"1909.00326","question":"How do their models decide how much improtance to give to the output words?","question_id":"93beae291b455e5d3ecea6ac73b83632a3ae7ec7"}
+{"paper_id":"1909.00326","question":"How do they measure which words are under-translated by NMT models?","question_id":"aef607d2ac46024be17b1ddd0ed3f13378c563a6"}
+{"paper_id":"1909.00512","question":"What experiments are proposed to test that upper layers produce context-specific embeddings?","question_id":"1ec152119cf756b16191b236c85522afeed11f59"}
+{"paper_id":"1909.01362","question":"What labels for antisocial events are available in datasets?","question_id":"c74185bced810449c5f438f11ed6a578d1e359b4"}
+{"paper_id":"1909.01383","question":"what was the baseline?","question_id":"126ff22bfcc14a2f7e1a06a91ba7b646003e9cf0"}
+{"paper_id":"1909.02304","question":"What is the strong baseline?","question_id":"03c967763e51ef2537793db7902e2c9c17e43e95"}
+{"paper_id":"1909.03135","question":"Why is lemmatization not necessary in English?","question_id":"220d11a03897d85af91ec88a9b502815c7d2b6f3"}
+{"paper_id":"1909.03135","question":"What other examples of morphologically-rich languages do the authors give?","question_id":"22815878083ebd2f9e08bc33a5e733063dac7a0f"}
+{"paper_id":"1909.03405","question":"What BERT model do they test?","question_id":"bc31a3d2f7c608df8c019a64d64cb0ccc5669210"}
+{"paper_id":"1909.03582","question":"What is this method improvement over the best performing state-of-the-art?","question_id":"ae7c93646aa5f3206cd759904965b4d484d12f83"}
+{"paper_id":"1909.03582","question":"Which baselines are used for evaluation?","question_id":"d1ec42b2b5a3c956ff528543636e024bfde5e5ba"}
+{"paper_id":"1909.06200","question":"How did the authors find ironic data on twitter?","question_id":"e3a2d8886f03e78ed5e138df870f48635875727e"}
+{"paper_id":"1909.07575","question":"What are the baselines?","question_id":"af34051bf3e628c1e2a00b110bb84e5f018b419f"}
+{"paper_id":"1909.08089","question":"What do they mean by global and local context?","question_id":"b66c9a4021b6c8529cac1a2b54dacd8ec79afa5f"}
+{"paper_id":"1909.09551","question":"How they utilize LDA and Gibbs sampling to evaluate ISWC and WWW publications?","question_id":"54830abe73fef4e629a36866ceeeca10214bd2c8"}
+{"paper_id":"1909.10012","question":"How do profile changes vary for influential leads and their followers over the social movement?","question_id":"d4db7df65aa4ece63e1de813e5ce98ce1b4dbe7f"}
+{"paper_id":"1909.11687","question":"What state-of-the-art compression techniques were used in the comparison?","question_id":"efe9bad55107a6be7704ed97ecce948a8ca7b1d2"}
+{"paper_id":"1909.13104","question":"What language(s) is/are represented in the dataset?","question_id":"1e775cf30784e6b1c2b573294a82e145a3f959bb"}
+{"paper_id":"1909.13104","question":"What dataset is used for this work?","question_id":"21548433abd21346659505296fb0576e78287a74"}
+{"paper_id":"1910.01863","question":"What evaluation criteria and metrics were used to evaluate the generated text?","question_id":"abe2393415e533cb06311e74ed1c5674cff8571f"}
+{"paper_id":"1910.06036","question":"How they extract \"structured answer-relevant relation\"?","question_id":"1d197cbcac7b3f4015416f0152a6692e881ada6c"}
+{"paper_id":"1910.07601","question":"Which approach out of two proposed in the paper performed better in experiments?","question_id":"c6a0b9b5dabcefda0233320dd1548518a0ae758e"}
+{"paper_id":"1910.08293","question":"What baseline models are used?","question_id":"357eb9f0c07fa45e482d998a8268bd737beb827f"}
+{"paper_id":"1910.09982","question":"What dataset was used?","question_id":"df5a4505edccc0ee11349ed6e7958cf6b84c9ed4"}
+{"paper_id":"1910.12574","question":"What evidence do the authors present that the model can capture some biases in data annotation and collection?","question_id":"893ec40b678a72760b6802f6abf73b8f487ae639"}
+{"paper_id":"1910.12574","question":"What new fine-tuning methods are presented?","question_id":"afb77b11da41cd0edcaa496d3f634d18e48d7168"}
+{"paper_id":"1910.12795","question":"What off-the-shelf reward learning algorithm from RL for joint data manipulation learning and model training is adapted?","question_id":"223dc2b9ea34addc0f502003c2e1c1141f6b36a7"}
+{"paper_id":"1910.14076","question":"How big are improvements of small-scale unbalanced datasets when sentence representation is enhanced with topic information?","question_id":"a712718e6596ba946f29a99838d82f95b9ebb1ce"}
+{"paper_id":"1910.14076","question":"How big is dataset for testing?","question_id":"dfca00be3284cc555a6a4eac4831471fb1f5875b"}
+{"paper_id":"1910.14537","question":"What is meant by closed test setting?","question_id":"186b7978ee33b563a37139adff1da7d51a60f581"}
+{"paper_id":"1910.14537","question":"How does Gaussian-masked directional multi-head attention works?","question_id":"709feae853ec0362d4e883db8af41620da0677fe"}
+{"paper_id":"1910.14599","question":"What data sources do they use for creating their dataset?","question_id":"af5730d82535464cedfa707a03415ac2e7a21295"}
+{"paper_id":"1911.00841","question":"Are the experts comparable to real-world users?","question_id":"3c3807f226ba72fc41f59f0338f12a49a0c35605"}
+{"paper_id":"1911.00841","question":"Are the answers double (and not triple) annotated?","question_id":"c70bafc35e27be9d1efae60596bc0dd390c124c0"}
+{"paper_id":"1911.01371","question":"How did they obtain the OSG dataset?","question_id":"051df74dc643498e95d16e58851701628fdfd43e"}
+{"paper_id":"1911.01371","question":"How large is the Twitter dataset?","question_id":"33554065284110859a8ea3ca7346474ab2cab100"}
+{"paper_id":"1911.02855","question":"What are method's improvements of F1 w.r.t. baseline BERT tagger for Chinese POS datasets?","question_id":"72f7ef55e150e16dcf97fe443aff9971a32414ef"}
+{"paper_id":"1911.02855","question":"What are method's improvements of F1 for NER task for English and Chinese datasets?","question_id":"b5bc34e1e381dbf972d0b594fe8c66ff75305d71"}
+{"paper_id":"1911.10049","question":"How larger are the training sets of these versions of ELMo compared to the previous ones?","question_id":"603fee7314fa65261812157ddfc2c544277fcf90"}
+{"paper_id":"1912.00667","question":"Which real-world datasets are used?","question_id":"3941401a182a3d6234894a5c8a75d48c6116c45c"}
+{"paper_id":"1912.00667","question":"What type of classifiers are used?","question_id":"bc730e4d964b6a66656078e2da130310142ab641"}
+{"paper_id":"1912.00903","question":"What is a normal reading paradigm?","question_id":"e831041d50f3922265330fcbee5a980d0e2586dd"}
+{"paper_id":"1912.01214","question":"what language pairs are explored?","question_id":"5eda469a8a77f028d0c5f1acd296111085614537"}
+{"paper_id":"1912.01214","question":"what are the pivot-based baselines?","question_id":"f5e6f43454332e0521a778db0b769481e23e7682"}
+{"paper_id":"1912.01772","question":"What are the models used for the baseline of the three NLP tasks?","question_id":"5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde"}
+{"paper_id":"1912.03627","question":"what accents are present in the corpus?","question_id":"b1a068c1050e2bed12d5c9550c73e59cd5b1f78d"}
+{"paper_id":"1912.03804","question":"What conclusions do the authors draw from their finding that the emotional appeal of ISIS and Catholic materials are similar?","question_id":"f318a2851d7061f05a5b32b94251f943480fbd15"}
+{"paper_id":"1912.04961","question":"What is the baseline?","question_id":"99e78c390932594bd833be0f5c890af5c605d808"}
+{"paper_id":"1912.06262","question":"what were their performance results?","question_id":"9a8b9ea3176d30da2453cac6e9347737c729a538"}
+{"paper_id":"1912.08960","question":"How is diversity measured?","question_id":"509af1f11bd6f3db59284258e18fdfebe86cae47"}
+{"paper_id":"1912.08960","question":"Are the images from a specific domain?","question_id":"50e80cfa84200717921840fddcf3b051a9216ad8"}
+{"paper_id":"1912.10011","question":"Which qualitative metric are used for evaluation?","question_id":"79a44a68bb57b375d8a57a0a7f522d33476d9f33"}
+{"paper_id":"1912.13337","question":"Do they focus on Reading Comprehension or multiple choice question answering?","question_id":"5bb3c27606c59d73fd6944ba7382096de4fa58d8"}
+{"paper_id":"1912.13337","question":"After how many hops does accuracy decrease?","question_id":"8de9f14c7c4f37ab103bc8a639d6d80ade1bc27b"}
+{"paper_id":"2001.01269","question":"Which hand-crafted features are combined with word2vec?","question_id":"0d34c0812f1e69ea33f76ca8c24c23b0415ebc8d"}
+{"paper_id":"2001.01269","question":"What word-based and dictionary-based feature are used?","question_id":"73e83c54251f6a07744413ac8b8bed6480b2294f"}
+{"paper_id":"2001.02284","question":"Do they use off-the-shelf NLP systems to build their assitant?","question_id":"ee417fea65f9b1029455797671da0840c8c1abbe"}
+{"paper_id":"2001.07820","question":"What datasets do they use?","question_id":"395b61d368e8766014aa960fde0192e4196bcb85"}
+{"paper_id":"2001.07820","question":"What are the benchmark attacking methods?","question_id":"4ef11518b40cc55d86c485f14e24732123b0d907"}
+{"paper_id":"2001.08868","question":"On what Text-Based Games are experiments performed?","question_id":"2c947447d81252397839d58c75ebcc71b34379b5"}
+{"paper_id":"2002.01207","question":"what surface-level features are used?","question_id":"48bd71477d5f89333fa7ce5c4556e4d950fb16ed"}
+{"paper_id":"2002.01207","question":"what are the previous state of the art?","question_id":"db72a78a7102b5f0e75a4d9e1a06a3c2e7aabb21"}
+{"paper_id":"2002.01984","question":"What dataset did they use?","question_id":"e807d347742b2799bc347c0eff19b4c270449fee"}
+{"paper_id":"2002.03407","question":"Is the template-based model realistic?  ","question_id":"10d450960907091f13e0be55f40bcb96f44dd074"}
+{"paper_id":"2002.03407","question":"What is the recent abstractive summarization method in this paper?","question_id":"c21b87c97d1afac85ece2450ee76d01c946de668"}
+{"paper_id":"2002.04095","question":"How is segmentation quality evaluated?","question_id":"f8da63df16c4c42093e5778c01a8e7e9b270142e"}
+{"paper_id":"2002.07306","question":"What datasets are used for evaluation?","question_id":"d01c51155e4719bf587d114bcd403b273c77246f"}
+{"paper_id":"2002.07306","question":"How much training data from the non-English language is used by the system?","question_id":"f9aa055bf73185ba939dfb03454384810eb17ad1"}
+{"paper_id":"2002.12612","question":"What are the global network features which quantify different aspects of the sharing process?","question_id":"d7644c674887ca9708eb12107acd964ae53b216d"}
+{"paper_id":"2003.03014","question":"How do they identify discussions of LGBTQ people in the New York Times?","question_id":"d41e20ec716b5904a272938e5a8f5f3f15a7779e"}
+{"paper_id":"2003.03106","question":"What are the other algorithms tested?","question_id":"6b53e1f46ae4ba9b75117fc6e593abded89366be"}
+{"paper_id":"2003.04642","question":"What modern MRC gold standards are analyzed?","question_id":"9ecde59ffab3c57ec54591c3c7826a9188b2b270"}
+{"paper_id":"2003.04866","question":"How were the datasets annotated?","question_id":"71b1af123fe292fd9950b8439db834212f0b0e32"}
+{"paper_id":"2003.08385","question":"What annotations are present in dataset?","question_id":"787c4d4628eac00dbceb1c96020bff0090edca46"}
+{"paper_id":"2003.11563","question":"How is \"propaganda\" defined for the purposes of this study?","question_id":"64af7f5c109ed10eda4fb1b70ecda21e6d5b96c8"}
+{"paper_id":"2004.01853","question":"Which of the three pretraining tasks is the most helpful?","question_id":"ed2eb4e54b641b7670ab5a7060c7b16c628699ab"}
+{"paper_id":"2004.02192","question":"In what way is the offensive dataset not biased by topic, dialect or target?","question_id":"59e58c6fc63cf5b54b632462465bfbd85b1bf3dd"}
+{"paper_id":"2004.02192","question":"How many tweets are in the dataset?","question_id":"b3de9357c569fb1454be8f2ac5fcecaea295b967"}
+{"paper_id":"2004.03354","question":"What in-domain text did they use?","question_id":"16535db1d73a9373ffe9d6eedaa2369cefd91ac4"}
+{"paper_id":"2004.04721","question":"Do they recommend translating the premise and hypothesis together?","question_id":"0737954caf66f2b4c898b356d2a3c43748b9706b"}
+{"paper_id":"2004.04721","question":"What are examples of these artificats?","question_id":"73906462bd3415f23d6378590a5ba28709b17605"}

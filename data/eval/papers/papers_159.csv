@@ -1,0 +1,160 @@
+paper_title,pdf,arxiv,questions,paper_id
+Robustly Leveraging Prior Knowledge in Text Classification,https://arxiv.org/pdf/1503.00841,https://arxiv.org/abs/1503.00841,Q001,1503.00841
+Argumentation Mining in User-Generated Web Discourse,https://arxiv.org/pdf/1601.02403,https://arxiv.org/abs/1601.02403,Q002,1601.02403
+A Bayesian Model of Multilingual Unsupervised Semantic Role Induction,https://arxiv.org/pdf/1603.01514,https://arxiv.org/abs/1603.01514,Q003,1603.01514
+Revisiting Summarization Evaluation for Scientific Articles,https://arxiv.org/pdf/1604.00400,https://arxiv.org/abs/1604.00400,Q004,1604.00400
+Character-Level Question Answering with Attention,https://arxiv.org/pdf/1604.00727,https://arxiv.org/abs/1604.00727,Q005,1604.00727
+To Swap or Not to Swap? Exploiting Dependency Word Pairs for Reordering in Statistical Machine Translation,https://arxiv.org/pdf/1608.01084,https://arxiv.org/abs/1608.01084,Q006,1608.01084
+Robust Named Entity Recognition in Idiosyncratic Domains,https://arxiv.org/pdf/1608.06757,https://arxiv.org/abs/1608.06757,Q007,1608.06757
+Visual Question: Predicting If a Crowd Will Agree on the Answer,https://arxiv.org/pdf/1608.08188,https://arxiv.org/abs/1608.08188,Q008,1608.08188
+Identifying Dogmatism in Social Media: Signals and Models,https://arxiv.org/pdf/1609.00425,https://arxiv.org/abs/1609.00425,Q009,1609.00425
+Improving Correlation with Human Judgments by Integrating Semantic Similarity with Second--Order Vectors,https://arxiv.org/pdf/1609.00559,https://arxiv.org/abs/1609.00559,Q010,1609.00559
+Embracing data abundance: BookTest Dataset for Reading Comprehension,https://arxiv.org/pdf/1610.00956,https://arxiv.org/abs/1610.00956,Q011,1610.00956
+A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks,https://arxiv.org/pdf/1610.08815,https://arxiv.org/abs/1610.08815,Q012,1610.08815
+Quasi-Recurrent Neural Networks,https://arxiv.org/pdf/1611.01576,https://arxiv.org/abs/1611.01576,Q013,1611.01576
+Distant supervision for emotion detection using Facebook reactions,https://arxiv.org/pdf/1611.02988,https://arxiv.org/abs/1611.02988,Q014,1611.02988
+UTCNN: a Deep Learning Model of Stance Classificationon on Social Media Text,https://arxiv.org/pdf/1611.03599,https://arxiv.org/abs/1611.03599,Q015,1611.03599
+Toward Multilingual Neural Machine Translation with Universal Encoder and Decoder,https://arxiv.org/pdf/1611.04798,https://arxiv.org/abs/1611.04798,Q016,1611.04798
+Knowledge Graph Representation with Jointly Structural and Textual Encoding,https://arxiv.org/pdf/1611.08661,https://arxiv.org/abs/1611.08661,Q017,1611.08661
+Improving the Performance of Neural Machine Translation Involving Morphologically Rich Languages,https://arxiv.org/pdf/1612.02482,https://arxiv.org/abs/1612.02482,Q018,1612.02482
+Predicting the Industry of Users on Social Media,https://arxiv.org/pdf/1612.08205,https://arxiv.org/abs/1612.08205,Q019,1612.08205
+Distinguishing Antonyms and Synonyms in a Pattern-based Neural Network,https://arxiv.org/pdf/1701.02962,https://arxiv.org/abs/1701.02962,Q020,1701.02962
+Harnessing Cognitive Features for Sarcasm Detection,https://arxiv.org/pdf/1701.05574,https://arxiv.org/abs/1701.05574,Q021 Q022,1701.05574
+Learning Concept Embeddings for Efficient Bag-of-Concepts Densification,https://arxiv.org/pdf/1702.03342,https://arxiv.org/abs/1702.03342,Q023,1702.03342
+Deep LSTM for Large Vocabulary Continuous Speech Recognition,https://arxiv.org/pdf/1703.07090,https://arxiv.org/abs/1703.07090,Q024,1703.07090
+Topic Identification for Speech without ASR,https://arxiv.org/pdf/1703.07476,https://arxiv.org/abs/1703.07476,Q025,1703.07476
+Automated News Suggestions for Populating Wikipedia Entity Pages,https://arxiv.org/pdf/1703.10344,https://arxiv.org/abs/1703.10344,Q026,1703.10344
+Bringing Structure into Summaries: Crowdsourcing a Benchmark Corpus of Concept Maps,https://arxiv.org/pdf/1704.04452,https://arxiv.org/abs/1704.04452,Q027 Q028,1704.04452
+Improved Neural Relation Detection for Knowledge Base Question Answering,https://arxiv.org/pdf/1704.06194,https://arxiv.org/abs/1704.06194,Q029,1704.06194
+A Hybrid Architecture for Multi-Party Conversational Systems,https://arxiv.org/pdf/1705.01214,https://arxiv.org/abs/1705.01214,Q030 Q031,1705.01214
+Dynamic Compositional Neural Networks over Tree Structure,https://arxiv.org/pdf/1705.04153,https://arxiv.org/abs/1705.04153,Q032,1705.04153
+Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks,https://arxiv.org/pdf/1706.00139,https://arxiv.org/abs/1706.00139,Q033,1706.00139
+Text Summarization using Abstract Meaning Representation,https://arxiv.org/pdf/1706.01678,https://arxiv.org/abs/1706.01678,Q034,1706.01678
+Measuring Offensive Speech in Online Political Discourse,https://arxiv.org/pdf/1706.01875,https://arxiv.org/abs/1706.01875,Q035 Q036,1706.01875
+Massively Multilingual Neural Grapheme-to-Phoneme Conversion,https://arxiv.org/pdf/1708.01464,https://arxiv.org/abs/1708.01464,Q037,1708.01464
+Structured Embedding Models for Grouped Data,https://arxiv.org/pdf/1709.10367,https://arxiv.org/abs/1709.10367,Q038 Q039,1709.10367
+What does Attention in Neural Machine Translation Pay Attention to?,https://arxiv.org/pdf/1710.03348,https://arxiv.org/abs/1710.03348,Q040,1710.03348
+Crowdsourcing for Beyond Polarity Sentiment Analysis A Pure Emotion Lexicon,https://arxiv.org/pdf/1710.04203,https://arxiv.org/abs/1710.04203,Q041,1710.04203
+How big is big enough? Unsupervised word sense disambiguation using a very large corpus,https://arxiv.org/pdf/1710.07960,https://arxiv.org/abs/1710.07960,Q042,1710.07960
+Mining Supervisor Evaluation and Peer Feedback in Performance Appraisals,https://arxiv.org/pdf/1712.00991,https://arxiv.org/abs/1712.00991,Q043 Q044,1712.00991
+A Novel Approach for Effective Learning in Low Resourced Scenarios,https://arxiv.org/pdf/1712.05608,https://arxiv.org/abs/1712.05608,Q045,1712.05608
+Deep Learning for Detecting Cyberbullying Across Multiple Social Media Platforms,https://arxiv.org/pdf/1801.06482,https://arxiv.org/abs/1801.06482,Q046,1801.06482
+Paraphrase-Supervised Models of Compositionality,https://arxiv.org/pdf/1801.10293,https://arxiv.org/abs/1801.10293,Q047,1801.10293
+Disunited Nations? A Multiplex Network Approach to Detecting Preference Affinity Blocs using Texts and Votes,https://arxiv.org/pdf/1802.00396,https://arxiv.org/abs/1802.00396,Q048 Q049,1802.00396
+Towards a Continuous Knowledge Learning Engine for Chatbots,https://arxiv.org/pdf/1802.06024,https://arxiv.org/abs/1802.06024,Q050,1802.06024
+Multimodal Named Entity Recognition for Short Social Media Posts,https://arxiv.org/pdf/1802.07862,https://arxiv.org/abs/1802.07862,Q051 Q052,1802.07862
+MCScript: A Novel Dataset for Assessing Machine Comprehension Using Script Knowledge,https://arxiv.org/pdf/1803.05223,https://arxiv.org/abs/1803.05223,Q053 Q054,1803.05223
+Simple and Effective Semi-Supervised Question Answering,https://arxiv.org/pdf/1804.00720,https://arxiv.org/abs/1804.00720,Q055,1804.00720
+Improving Implicit Discourse Relation Classification by Modeling Inter-dependencies of Discourse Units in a Paragraph,https://arxiv.org/pdf/1804.05918,https://arxiv.org/abs/1804.05918,Q056,1804.05918
+Generating Descriptions from Structured Data Using a Bifocal Attention Mechanism and Gated Orthogonalization,https://arxiv.org/pdf/1804.07789,https://arxiv.org/abs/1804.07789,Q057 Q058,1804.07789
+Examining Gender and Race Bias in Two Hundred Sentiment Analysis Systems,https://arxiv.org/pdf/1805.04508,https://arxiv.org/abs/1805.04508,Q059,1805.04508
+Neural User Simulation for Corpus-based Policy Optimisation for Spoken Dialogue Systems,https://arxiv.org/pdf/1805.06966,https://arxiv.org/abs/1805.06966,Q060,1805.06966
+Combining Advanced Methods in Japanese-Vietnamese Neural Machine Translation,https://arxiv.org/pdf/1805.07133,https://arxiv.org/abs/1805.07133,Q061,1805.07133
+Text Classification based on Word Subspace with Term-Frequency,https://arxiv.org/pdf/1806.03125,https://arxiv.org/abs/1806.03125,Q062,1806.03125
+Entity Commonsense Representation for Neural Abstractive Summarization,https://arxiv.org/pdf/1806.05504,https://arxiv.org/abs/1806.05504,Q063,1806.05504
+Imparting Interpretability to Word Embeddings while Preserving Semantic Structure,https://arxiv.org/pdf/1807.07279,https://arxiv.org/abs/1807.07279,Q064,1807.07279
+Ancient-Modern Chinese Translation with a Large Training Dataset,https://arxiv.org/pdf/1808.03738,https://arxiv.org/abs/1808.03738,Q065,1808.03738
+Pyramidal Recurrent Unit for Language Modeling,https://arxiv.org/pdf/1808.09029,https://arxiv.org/abs/1808.09029,Q066,1808.09029
+Unsupervised Learning of Syntactic Structure with Invertible Neural Projections,https://arxiv.org/pdf/1808.09111,https://arxiv.org/abs/1808.09111,Q067,1808.09111
+Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification,https://arxiv.org/pdf/1809.00530,https://arxiv.org/abs/1809.00530,Q068,1809.00530
+Multilingual Clustering of Streaming News,https://arxiv.org/pdf/1809.00540,https://arxiv.org/abs/1809.00540,Q069,1809.00540
+Causal Explanation Analysis on Social Media,https://arxiv.org/pdf/1809.01202,https://arxiv.org/abs/1809.01202,Q070,1809.01202
+Cell-aware Stacked LSTMs for Modeling Sentences,https://arxiv.org/pdf/1809.02279,https://arxiv.org/abs/1809.02279,Q071 Q072,1809.02279
+Explicit Utilization of General Knowledge in Machine Reading Comprehension,https://arxiv.org/pdf/1809.03449,https://arxiv.org/abs/1809.03449,Q073 Q074,1809.03449
+Knowledge Based Machine Reading Comprehension,https://arxiv.org/pdf/1809.04267,https://arxiv.org/abs/1809.04267,Q075,1809.04267
+Automatic Judgment Prediction via Legal Reading Comprehension,https://arxiv.org/pdf/1809.06537,https://arxiv.org/abs/1809.06537,Q076 Q077,1809.06537
+Multimodal Speech Emotion Recognition Using Audio and Text,https://arxiv.org/pdf/1810.04635,https://arxiv.org/abs/1810.04635,Q078 Q079,1810.04635
+Generating Diverse Numbers of Diverse Keyphrases,https://arxiv.org/pdf/1810.05241,https://arxiv.org/abs/1810.05241,Q080,1810.05241
+Embedding Geographic Locations for Modelling the Natural Environment using Flickr Tags and Structured Data,https://arxiv.org/pdf/1810.12091,https://arxiv.org/abs/1810.12091,Q081,1810.12091
+ReviewQA: a relational aspect-based opinion reading dataset,https://arxiv.org/pdf/1810.12196,https://arxiv.org/abs/1810.12196,Q082,1810.12196
+DOLORES: Deep Contextualized Knowledge Graph Embeddings,https://arxiv.org/pdf/1811.00147,https://arxiv.org/abs/1811.00147,Q083 Q084,1811.00147
+From Free Text to Clusters of Content in Health Records: An Unsupervised Graph Partitioning Approach,https://arxiv.org/pdf/1811.05711,https://arxiv.org/abs/1811.05711,Q085,1811.05711
+Neural Collective Entity Linking,https://arxiv.org/pdf/1811.08603,https://arxiv.org/abs/1811.08603,Q086,1811.08603
+A Joint Model for Multimodal Document Quality Assessment,https://arxiv.org/pdf/1901.01010,https://arxiv.org/abs/1901.01010,Q087 Q088,1901.01010
+A Question-Entailment Approach to Question Answering,https://arxiv.org/pdf/1901.08079,https://arxiv.org/abs/1901.08079,Q089,1901.08079
+Pretraining-Based Natural Language Generation for Text Summarization,https://arxiv.org/pdf/1902.09243,https://arxiv.org/abs/1902.09243,Q090,1902.09243
+Fast Prototyping a Dialogue Comprehension System for Nurse-Patient Conversations on Symptom Monitoring,https://arxiv.org/pdf/1903.03530,https://arxiv.org/abs/1903.03530,Q091,1903.03530
+Grammatical Error Correction and Style Transfer via Zero-shot Monolingual Translation,https://arxiv.org/pdf/1903.11283,https://arxiv.org/abs/1903.11283,Q092,1903.11283
+Using Monolingual Data in Neural Machine Translation: a Systematic Study,https://arxiv.org/pdf/1903.11437,https://arxiv.org/abs/1903.11437,Q093,1903.11437
+Predicting Annotation Difficulty to Improve Task Routing and Model Performance for Biomedical Information Extraction,https://arxiv.org/pdf/1905.07791,https://arxiv.org/abs/1905.07791,Q094,1905.07791
+When to reply? Context Sensitive Models to Predict Instructor Interventions in MOOC Forums,https://arxiv.org/pdf/1905.10851,https://arxiv.org/abs/1905.10851,Q095 Q096,1905.10851
+Combating Adversarial Misspellings with Robust Word Recognition,https://arxiv.org/pdf/1905.11268,https://arxiv.org/abs/1905.11268,Q097,1905.11268
+Pre-training of Graph Augmented Transformers for Medication Recommendation,https://arxiv.org/pdf/1906.00346,https://arxiv.org/abs/1906.00346,Q098,1906.00346
+Multi-task Pairwise Neural Ranking for Hashtag Segmentation,https://arxiv.org/pdf/1906.00790,https://arxiv.org/abs/1906.00790,Q099,1906.00790
+A Surprising Density of Illusionable Natural Speech,https://arxiv.org/pdf/1906.01040,https://arxiv.org/abs/1906.01040,Q100,1906.01040
+State-of-the-Art Vietnamese Word Segmentation,https://arxiv.org/pdf/1906.07662,https://arxiv.org/abs/1906.07662,Q101 Q102,1906.07662
+How we do things with words: Analyzing text as social and cultural data,https://arxiv.org/pdf/1907.01468,https://arxiv.org/abs/1907.01468,Q103,1907.01468
+Exploiting Out-of-Domain Parallel Data through Multilingual Transfer Learning for Low-Resource Neural Machine Translation,https://arxiv.org/pdf/1907.03060,https://arxiv.org/abs/1907.03060,Q104,1907.03060
+TWEETQA: A Social Media Focused Question Answering Dataset,https://arxiv.org/pdf/1907.06292,https://arxiv.org/abs/1907.06292,Q105,1907.06292
+Semi-supervised Thai Sentence Segmentation Using Local and Distant Word Representations,https://arxiv.org/pdf/1908.01294,https://arxiv.org/abs/1908.01294,Q106,1908.01294
+Evaluating Tag Recommendations for E-Book Annotation Using a Semantic Similarity Metric,https://arxiv.org/pdf/1908.04042,https://arxiv.org/abs/1908.04042,Q107,1908.04042
+Multi-class Hierarchical Question Classification for Multiple Choice Science Exams,https://arxiv.org/pdf/1908.05441,https://arxiv.org/abs/1908.05441,Q108,1908.05441
+Named Entity Recognition for Nepali Language,https://arxiv.org/pdf/1908.05828,https://arxiv.org/abs/1908.05828,Q109,1908.05828
+EmotionX-IDEA: Emotion BERT -- an Affectional Model for Conversation,https://arxiv.org/pdf/1908.06264,https://arxiv.org/abs/1908.06264,Q110 Q111,1908.06264
+Message Passing Attention Networks for Document Understanding,https://arxiv.org/pdf/1908.06267,https://arxiv.org/abs/1908.06267,Q112,1908.06267
+ARAML: A Stable Adversarial Training Framework for Text Generation,https://arxiv.org/pdf/1908.07195,https://arxiv.org/abs/1908.07195,Q113,1908.07195
+Text Summarization with Pretrained Encoders,https://arxiv.org/pdf/1908.08345,https://arxiv.org/abs/1908.08345,Q114,1908.08345
+Gender Representation in French Broadcast Corpora and Its Impact on ASR Performance,https://arxiv.org/pdf/1908.08717,https://arxiv.org/abs/1908.08717,Q115,1908.08717
+Open Event Extraction from Online Text using a Generative Adversarial Network,https://arxiv.org/pdf/1908.09246,https://arxiv.org/abs/1908.09246,Q116,1908.09246
+Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,https://arxiv.org/pdf/1908.10084,https://arxiv.org/abs/1908.10084,Q117 Q118,1908.10084
+Adaptively Sparse Transformers,https://arxiv.org/pdf/1909.00015,https://arxiv.org/abs/1909.00015,Q119,1909.00015
+Towards Understanding Neural Machine Translation with Word Importance,https://arxiv.org/pdf/1909.00326,https://arxiv.org/abs/1909.00326,Q120 Q121,1909.00326
+"How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings",https://arxiv.org/pdf/1909.00512,https://arxiv.org/abs/1909.00512,Q122,1909.00512
+Trouble on the Horizon: Forecasting the Derailment of Online Conversations as they Develop,https://arxiv.org/pdf/1909.01362,https://arxiv.org/abs/1909.01362,Q123,1909.01362
+Context-Aware Monolingual Repair for Neural Machine Translation,https://arxiv.org/pdf/1909.01383,https://arxiv.org/abs/1909.01383,Q124,1909.01383
+"Table-to-Text Generation with Effective Hierarchical Encoder on Three Dimensions (Row, Column and Time)",https://arxiv.org/pdf/1909.02304,https://arxiv.org/abs/1909.02304,Q125,1909.02304
+To lemmatize or not to lemmatize: how word normalisation affects ELMo performance in word sense disambiguation,https://arxiv.org/pdf/1909.03135,https://arxiv.org/abs/1909.03135,Q126 Q127,1909.03135
+Symmetric Regularization based BERT for Pair-wise Semantic Reasoning,https://arxiv.org/pdf/1909.03405,https://arxiv.org/abs/1909.03405,Q128,1909.03405
+Clickbait? Sensational Headline Generation with Auto-tuned Reinforcement Learning,https://arxiv.org/pdf/1909.03582,https://arxiv.org/abs/1909.03582,Q129 Q130,1909.03582
+A Neural Approach to Irony Generation,https://arxiv.org/pdf/1909.06200,https://arxiv.org/abs/1909.06200,Q131,1909.06200
+Bridging the Gap between Pre-Training and Fine-Tuning for End-to-End Speech Translation,https://arxiv.org/pdf/1909.07575,https://arxiv.org/abs/1909.07575,Q132,1909.07575
+Extractive Summarization of Long Documents by Combining Global and Local Context,https://arxiv.org/pdf/1909.08089,https://arxiv.org/abs/1909.08089,Q133,1909.08089
+Natural Language Processing via LDA Topic Model in Recommendation Systems,https://arxiv.org/pdf/1909.09551,https://arxiv.org/abs/1909.09551,Q134,1909.09551
+Is change the only constant? Profile change perspective on #LokSabhaElections2019,https://arxiv.org/pdf/1909.10012,https://arxiv.org/abs/1909.10012,Q135,1909.10012
+Extreme Language Model Compression with Optimal Subwords and Shared Projections,https://arxiv.org/pdf/1909.11687,https://arxiv.org/abs/1909.11687,Q136,1909.11687
+Attention-based method for categorizing different types of online harassment language,https://arxiv.org/pdf/1909.13104,https://arxiv.org/abs/1909.13104,Q137 Q138,1909.13104
+Template-free Data-to-Text Generation of Finnish Sports News,https://arxiv.org/pdf/1910.01863,https://arxiv.org/abs/1910.01863,Q139,1910.01863
+Improving Question Generation With to the Point Context,https://arxiv.org/pdf/1910.06036,https://arxiv.org/abs/1910.06036,Q140,1910.06036
+Contextual Joint Factor Acoustic Embeddings,https://arxiv.org/pdf/1910.07601,https://arxiv.org/abs/1910.07601,Q141,1910.07601
+Follow Alice into the Rabbit Hole: Giving Dialogue Agents Understanding of Human Level Attributes.,https://arxiv.org/pdf/1910.08293,https://arxiv.org/abs/1910.08293,Q142,1910.08293
+Findings of the NLP4IF-2019 Shared Task on Fine-Grained Propaganda Detection,https://arxiv.org/pdf/1910.09982,https://arxiv.org/abs/1910.09982,Q143,1910.09982
+A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media,https://arxiv.org/pdf/1910.12574,https://arxiv.org/abs/1910.12574,Q144 Q145,1910.12574
+Learning Data Manipulation for Augmentation and Weighting,https://arxiv.org/pdf/1910.12795,https://arxiv.org/abs/1910.12795,Q146,1910.12795
+A Neural Topic-Attention Model for Medical Term Abbreviation Disambiguation,https://arxiv.org/pdf/1910.14076,https://arxiv.org/abs/1910.14076,Q147 Q148,1910.14076
+Attention Is All You Need for Chinese Word Segmentation,https://arxiv.org/pdf/1910.14537,https://arxiv.org/abs/1910.14537,Q149 Q150,1910.14537
+Adversarial NLI: A New Benchmark for Natural Language Understanding,https://arxiv.org/pdf/1910.14599,https://arxiv.org/abs/1910.14599,Q151,1910.14599
+Question Answering for Privacy Policies: Combining Computational and Legal Perspectives,https://arxiv.org/pdf/1911.00841,https://arxiv.org/abs/1911.00841,Q152 Q153,1911.00841
+Affective Behaviour Analysis of On-line User Interactions: Are On-line Support Groups more Therapeutic than Twitter?,https://arxiv.org/pdf/1911.01371,https://arxiv.org/abs/1911.01371,Q154 Q155,1911.01371
+Dice Loss for Data-imbalanced NLP Tasks,https://arxiv.org/pdf/1911.02855,https://arxiv.org/abs/1911.02855,Q156 Q157,1911.02855
+High Quality ELMo Embeddings for Seven Less-Resourced Languages,https://arxiv.org/pdf/1911.10049,https://arxiv.org/abs/1911.10049,Q158,1911.10049
+A Human-AI Loop Approach for Joint Keyword Discovery and Expectation Estimation in Micropost Event Detection,https://arxiv.org/pdf/1912.00667,https://arxiv.org/abs/1912.00667,Q159 Q160,1912.00667
+ZuCo 2.0: A Dataset of Physiological Recordings During Natural Reading and Annotation,https://arxiv.org/pdf/1912.00903,https://arxiv.org/abs/1912.00903,Q161,1912.00903
+Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation,https://arxiv.org/pdf/1912.01214,https://arxiv.org/abs/1912.01214,Q162 Q163,1912.01214
+A Resource for Computational Experiments on Mapudungun,https://arxiv.org/pdf/1912.01772,https://arxiv.org/abs/1912.01772,Q164,1912.01772
+A Multi Purpose and Large Scale Speech Corpus in Persian and English for Speaker and Speech Recognition: The Deepmine Database,https://arxiv.org/pdf/1912.03627,https://arxiv.org/abs/1912.03627,Q165,1912.03627
+Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group,https://arxiv.org/pdf/1912.03804,https://arxiv.org/abs/1912.03804,Q166,1912.03804
+Medication Regimen Extraction From Clinical Conversations,https://arxiv.org/pdf/1912.04961,https://arxiv.org/abs/1912.04961,Q167,1912.04961
+Extracting clinical concepts from user queries,https://arxiv.org/pdf/1912.06262,https://arxiv.org/abs/1912.06262,Q168,1912.06262
+"Going Beneath the Surface: Evaluating Image Captioning for Grammaticality, Truthfulness and Diversity",https://arxiv.org/pdf/1912.08960,https://arxiv.org/abs/1912.08960,Q169 Q170,1912.08960
+A Hierarchical Model for Data-to-Text Generation,https://arxiv.org/pdf/1912.10011,https://arxiv.org/abs/1912.10011,Q171,1912.10011
+What Does My QA Model Know? Devising Controlled Probes using Expert Knowledge,https://arxiv.org/pdf/1912.13337,https://arxiv.org/abs/1912.13337,Q172 Q173,1912.13337
+Generating Word and Document Embeddings for Sentiment Analysis,https://arxiv.org/pdf/2001.01269,https://arxiv.org/abs/2001.01269,Q174 Q175,2001.01269
+Multipurpose Intelligent Process Automation via Conversational Assistant,https://arxiv.org/pdf/2001.02284,https://arxiv.org/abs/2001.02284,Q176,2001.02284
+Elephant in the Room: An Evaluation Framework for Assessing Adversarial Examples in NLP,https://arxiv.org/pdf/2001.07820,https://arxiv.org/abs/2001.07820,Q177 Q178,2001.07820
+Exploration Based Language Learning for Text-Based Games,https://arxiv.org/pdf/2001.08868,https://arxiv.org/abs/2001.08868,Q179,2001.08868
+Arabic Diacritic Recovery Using a Feature-Rich biLSTM Model,https://arxiv.org/pdf/2002.01207,https://arxiv.org/abs/2002.01207,Q180 Q181,2002.01207
+"UNCC Biomedical Semantic Question Answering Systems. BioASQ: Task-7B, Phase-B",https://arxiv.org/pdf/2002.01984,https://arxiv.org/abs/2002.01984,Q182,2002.01984
+Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis,https://arxiv.org/pdf/2002.03407,https://arxiv.org/abs/2002.03407,Q183 Q184,2002.03407
+Automatic Discourse Segmentation: an evaluation in French,https://arxiv.org/pdf/2002.04095,https://arxiv.org/abs/2002.04095,Q185,2002.04095
+From English To Foreign Languages: Transferring Pre-trained Language Models,https://arxiv.org/pdf/2002.07306,https://arxiv.org/abs/2002.07306,Q186 Q187,2002.07306
+A multi-layer approach to disinformation detection on Twitter,https://arxiv.org/pdf/2002.12612,https://arxiv.org/abs/2002.12612,Q188,2002.12612
+A Framework for the Computational Linguistic Analysis of Dehumanization,https://arxiv.org/pdf/2003.03014,https://arxiv.org/abs/2003.03014,Q189,2003.03014
+Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT,https://arxiv.org/pdf/2003.03106,https://arxiv.org/abs/2003.03106,Q190,2003.03106
+A Framework for Evaluation of Machine Reading Comprehension Gold Standards,https://arxiv.org/pdf/2003.04642,https://arxiv.org/abs/2003.04642,Q191,2003.04642
+Multi-SimLex: A Large-Scale Evaluation of Multilingual and Cross-Lingual Lexical Semantic Similarity,https://arxiv.org/pdf/2003.04866,https://arxiv.org/abs/2003.04866,Q192,2003.04866
+X-Stance: A Multilingual Multi-Target Dataset for Stance Detection,https://arxiv.org/pdf/2003.08385,https://arxiv.org/abs/2003.08385,Q193,2003.08385
+Cost-Sensitive BERT for Generalisable Sentence Classification with Imbalanced Data,https://arxiv.org/pdf/2003.11563,https://arxiv.org/abs/2003.11563,Q194,2003.11563
+STEP: Sequence-to-Sequence Transformer Pre-training for Document Summarization,https://arxiv.org/pdf/2004.01853,https://arxiv.org/abs/2004.01853,Q195,2004.01853
+Arabic Offensive Language on Twitter: Analysis and Experiments,https://arxiv.org/pdf/2004.02192,https://arxiv.org/abs/2004.02192,Q196 Q197,2004.02192
+Inexpensive Domain Adaptation of Pretrained Language Models: A Case Study on Biomedical Named Entity Recognition,https://arxiv.org/pdf/2004.03354,https://arxiv.org/abs/2004.03354,Q198,2004.03354
+Translation Artifacts in Cross-lingual Transfer Learning,https://arxiv.org/pdf/2004.04721,https://arxiv.org/abs/2004.04721,Q199 Q200,2004.04721

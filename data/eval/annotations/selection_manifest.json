@@ -1,0 +1,2209 @@
+{
+  "dataset": "QASPER v0.3",
+  "eligible_pool_sha256": "d4e6ec57c803e6efb0ca6cb6b8dc8c563a904aebb9bb090edf9e0e89f390733f",
+  "protocol": "qasper-long-v1",
+  "questions": [
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1503.00841",
+      "question_id": "6becff2967fe7c5256fe0b00231765be5b9db9f1",
+      "tokens": {
+        "canonical": 5081,
+        "markdown": 5162,
+        "plain": 5132
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(16000,infinity)",
+      "paper_id": "1601.02403",
+      "question_id": "2cd37743bcc7ea3bd405ce6d91e79e5339d7642e",
+      "tokens": {
+        "canonical": 19398,
+        "markdown": 19504,
+        "plain": 19464
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1603.01514",
+      "question_id": "50cc6c5f2dcf5fb87b56007f6a825fa7c90b64ed",
+      "tokens": {
+        "canonical": 5292,
+        "markdown": 5538,
+        "plain": 5506
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1604.00400",
+      "question_id": "74e866137b3452ec50fb6feaf5753c8637459e62",
+      "tokens": {
+        "canonical": 6353,
+        "markdown": 6680,
+        "plain": 6650
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1604.00727",
+      "question_id": "784ce5a983c5f2cc95a2c60ce66f2a8a50f3636f",
+      "tokens": {
+        "canonical": 5392,
+        "markdown": 5741,
+        "plain": 5711
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(6000,8000]",
+      "paper_id": "1608.01084",
+      "question_id": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "tokens": {
+        "canonical": 6019,
+        "markdown": 6517,
+        "plain": 6481
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1608.06757",
+      "question_id": "8eefa116e3c3d3db751423cc4095d1c4153d3a5f",
+      "tokens": {
+        "canonical": 4118,
+        "markdown": 4377,
+        "plain": 4353
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1608.08188",
+      "question_id": "ecd5770cf8cb12cb34285e26ab834301c17c53e1",
+      "tokens": {
+        "canonical": 5092,
+        "markdown": 6075,
+        "plain": 6051
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1609.00425",
+      "question_id": "a87a009c242d57c51fc94fe312af5e02070f898b",
+      "tokens": {
+        "canonical": 5776,
+        "markdown": 6296,
+        "plain": 6272
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1609.00559",
+      "question_id": "8b3d3953454c88bde88181897a7a2c0c8dd87e23",
+      "tokens": {
+        "canonical": 5776,
+        "markdown": 5918,
+        "plain": 5886
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1610.00956",
+      "question_id": "e5bc73974c79d96eee2b688e578a9de1d0eb38fd",
+      "tokens": {
+        "canonical": 5291,
+        "markdown": 5556,
+        "plain": 5526
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1610.08815",
+      "question_id": "3a6e843c6c81244c14730295cfb8b865cd7ede46",
+      "tokens": {
+        "canonical": 6597,
+        "markdown": 6932,
+        "plain": 6894
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1611.01576",
+      "question_id": "a130306c6662ff489df13fb3f8faa7cba8c52a21",
+      "tokens": {
+        "canonical": 4801,
+        "markdown": 5453,
+        "plain": 5431
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1611.02988",
+      "question_id": "de53af4eddbc30c808d90b8a11a29217d377569e",
+      "tokens": {
+        "canonical": 4363,
+        "markdown": 4554,
+        "plain": 4524
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1611.03599",
+      "question_id": "d3093062aebff475b4deab90815004051e802aa6",
+      "tokens": {
+        "canonical": 6017,
+        "markdown": 6419,
+        "plain": 6389
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1611.04798",
+      "question_id": "de0b650022ad8693465242ded169313419eed7d9",
+      "tokens": {
+        "canonical": 5774,
+        "markdown": 5918,
+        "plain": 5894
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1611.08661",
+      "question_id": "b36f867fcda5ad62c46d23513369337352aa01d2",
+      "tokens": {
+        "canonical": 5307,
+        "markdown": 5498,
+        "plain": 5468
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(6000,8000]",
+      "paper_id": "1612.02482",
+      "question_id": "44497509fdf5e87cff05cdcbe254fbd288d857ad",
+      "tokens": {
+        "canonical": 7019,
+        "markdown": 7312,
+        "plain": 7270
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1612.08205",
+      "question_id": "692c9c5d9ff9cd3e0ce8b5e4fa68dda9bd23dec1",
+      "tokens": {
+        "canonical": 5277,
+        "markdown": 5674,
+        "plain": 5646
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1701.02962",
+      "question_id": "2fbb6322e485e7743ec3fb4bb02d44bf4b5ea8a6",
+      "tokens": {
+        "canonical": 5472,
+        "markdown": 5797,
+        "plain": 5765
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1701.05574",
+      "question_id": "22732cb9476e521452bf0538f3fdb94cf3867651",
+      "tokens": {
+        "canonical": 4953,
+        "markdown": 5362,
+        "plain": 5322
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1701.05574",
+      "question_id": "4e748cb2b5e74d905d9b24b53be6cfdf326e8054",
+      "tokens": {
+        "canonical": 4953,
+        "markdown": 5362,
+        "plain": 5322
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1702.03342",
+      "question_id": "2a6003a74d051d0ebbe62e8883533a5f5e55078b",
+      "tokens": {
+        "canonical": 5440,
+        "markdown": 5980,
+        "plain": 5958
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1703.07090",
+      "question_id": "8060a773f6a136944f7b59758d08cc6f2a59693b",
+      "tokens": {
+        "canonical": 5708,
+        "markdown": 5976,
+        "plain": 5946
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1703.07476",
+      "question_id": "01e2d10178347d177519f792f86f25575106ddc7",
+      "tokens": {
+        "canonical": 4810,
+        "markdown": 4930,
+        "plain": 4910
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(8000,16000]",
+      "paper_id": "1703.10344",
+      "question_id": "2ee715c7c6289669f11a79743a6b2b696073805d",
+      "tokens": {
+        "canonical": 10376,
+        "markdown": 10766,
+        "plain": 10738
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1704.04452",
+      "question_id": "1522ccedbb1f668958f24cca070f640274bc2549",
+      "tokens": {
+        "canonical": 5567,
+        "markdown": 5831,
+        "plain": 5791
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1704.04452",
+      "question_id": "97466a37525536086ed5d6e5ed143df085682318",
+      "tokens": {
+        "canonical": 5567,
+        "markdown": 5831,
+        "plain": 5791
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1704.06194",
+      "question_id": "d3aa0449708cc861a51551b128d73e11d62207d2",
+      "tokens": {
+        "canonical": 6778,
+        "markdown": 7259,
+        "plain": 7225
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(16000,infinity)",
+      "paper_id": "1705.01214",
+      "question_id": "3e432d71512ffbd790a482c716e7079ee78ce732",
+      "tokens": {
+        "canonical": 17472,
+        "markdown": 17836,
+        "plain": 17800
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(16000,infinity)",
+      "paper_id": "1705.01214",
+      "question_id": "dd76130ec5fac477123fe8880472d03fbafddef6",
+      "tokens": {
+        "canonical": 17472,
+        "markdown": 17836,
+        "plain": 17800
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1705.04153",
+      "question_id": "ef396a34436072cb3c40b0c9bc9179fee4a168ae",
+      "tokens": {
+        "canonical": 6347,
+        "markdown": 6850,
+        "plain": 6814
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1706.00139",
+      "question_id": "981fd79dd69581659cb1d4e2b29178e82681eb4d",
+      "tokens": {
+        "canonical": 5925,
+        "markdown": 6457,
+        "plain": 6427
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1706.01678",
+      "question_id": "e8f969ffd637b82d04d3be28c51f0f3ca6b3883e",
+      "tokens": {
+        "canonical": 5741,
+        "markdown": 6135,
+        "plain": 6097
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1706.01875",
+      "question_id": "bdf93053b1b9b0a21f77ed370cf4d5a10df70e3e",
+      "tokens": {
+        "canonical": 4463,
+        "markdown": 4851,
+        "plain": 4835
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1706.01875",
+      "question_id": "dcc1115aeaf87118736e86f3e3eb85bf5541281c",
+      "tokens": {
+        "canonical": 4463,
+        "markdown": 4851,
+        "plain": 4835
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1708.01464",
+      "question_id": "113d791df6fcfc9cecfb7b1bebaf32cc2e4402ab",
+      "tokens": {
+        "canonical": 4338,
+        "markdown": 4592,
+        "plain": 4554
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1709.10367",
+      "question_id": "2dbf6fe095cd879a9bf40f110b7b72c8bdde9475",
+      "tokens": {
+        "canonical": 4366,
+        "markdown": 4661,
+        "plain": 4649
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1709.10367",
+      "question_id": "777217e025132ddc173cf33747ee590628a8f62f",
+      "tokens": {
+        "canonical": 4366,
+        "markdown": 4661,
+        "plain": 4649
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1710.03348",
+      "question_id": "91e326fde8b0a538bc34d419541b5990d8aae14b",
+      "tokens": {
+        "canonical": 4425,
+        "markdown": 4863,
+        "plain": 4835
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1710.04203",
+      "question_id": "c09a92e25e6a81369fcc4ae6045491f2690ccc10",
+      "tokens": {
+        "canonical": 6766,
+        "markdown": 6951,
+        "plain": 6921
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1710.07960",
+      "question_id": "5e324846a99a5573cd2e843d1657e87f4eb22fa6",
+      "tokens": {
+        "canonical": 5012,
+        "markdown": 5426,
+        "plain": 5400
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1712.00991",
+      "question_id": "e025061e199b121f2ac8f3d9637d9bf987d65cd5",
+      "tokens": {
+        "canonical": 4292,
+        "markdown": 4474,
+        "plain": 4452
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1712.00991",
+      "question_id": "fb3d30d59ed49e87f63d3735b876d45c4c6b8939",
+      "tokens": {
+        "canonical": 4292,
+        "markdown": 4474,
+        "plain": 4452
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1712.05608",
+      "question_id": "b21bc09193699dc9cfad523f3d5542b0b2ff1b8e",
+      "tokens": {
+        "canonical": 4076,
+        "markdown": 4185,
+        "plain": 4167
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1801.06482",
+      "question_id": "7e38e0279a620d3df05ab9b5e2795044f18d4471",
+      "tokens": {
+        "canonical": 4395,
+        "markdown": 4570,
+        "plain": 4546
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1801.10293",
+      "question_id": "74b4779de437c697fe702e51f23e2b0538b0f631",
+      "tokens": {
+        "canonical": 5459,
+        "markdown": 5804,
+        "plain": 5768
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(8000,16000]",
+      "paper_id": "1802.00396",
+      "question_id": "003d6f9722ddc2ee13e879fefafc315fb8e87cb9",
+      "tokens": {
+        "canonical": 10849,
+        "markdown": 11597,
+        "plain": 11575
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(8000,16000]",
+      "paper_id": "1802.00396",
+      "question_id": "c88a846197b72d25e04ec55f00ee3e72f655504c",
+      "tokens": {
+        "canonical": 10849,
+        "markdown": 11597,
+        "plain": 11575
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(8000,16000]",
+      "paper_id": "1802.06024",
+      "question_id": "a7d020120a45c39bee624f65443e09b895c10533",
+      "tokens": {
+        "canonical": 8423,
+        "markdown": 8629,
+        "plain": 8609
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1802.07862",
+      "question_id": "7cd22ca9e107d2b13a7cc94252aaa9007976b338",
+      "tokens": {
+        "canonical": 5501,
+        "markdown": 6068,
+        "plain": 6046
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1802.07862",
+      "question_id": "adbf33c6144b2f5c40d0c6a328a92687a476f371",
+      "tokens": {
+        "canonical": 5501,
+        "markdown": 6068,
+        "plain": 6046
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1803.05223",
+      "question_id": "2eb9280d72cde9de3aabbed993009a98a5fe0990",
+      "tokens": {
+        "canonical": 5787,
+        "markdown": 5997,
+        "plain": 5967
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1803.05223",
+      "question_id": "84bad9a821917cb96584cf5383c6d2a035358d7c",
+      "tokens": {
+        "canonical": 5787,
+        "markdown": 5997,
+        "plain": 5967
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1804.00720",
+      "question_id": "63c3550c6fb42f41a0c93133e9fca12ac00df9b3",
+      "tokens": {
+        "canonical": 4017,
+        "markdown": 4245,
+        "plain": 4227
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1804.05918",
+      "question_id": "bd5bd1765362c2d972a762ca12675108754aa437",
+      "tokens": {
+        "canonical": 5579,
+        "markdown": 5879,
+        "plain": 5845
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1804.07789",
+      "question_id": "c2e475adeddcdc4d637ef0d4f5065b6a9b299827",
+      "tokens": {
+        "canonical": 6067,
+        "markdown": 6484,
+        "plain": 6448
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(6000,8000]",
+      "paper_id": "1804.07789",
+      "question_id": "cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5",
+      "tokens": {
+        "canonical": 6067,
+        "markdown": 6484,
+        "plain": 6448
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1805.04508",
+      "question_id": "0f12dc077fe8e5b95ca9163cea1dd17195c96929",
+      "tokens": {
+        "canonical": 6039,
+        "markdown": 6577,
+        "plain": 6555
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1805.06966",
+      "question_id": "7006c66a15477b917656f435d66f63760d33a304",
+      "tokens": {
+        "canonical": 6397,
+        "markdown": 6827,
+        "plain": 6795
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1805.07133",
+      "question_id": "e35a7f9513ff1cc0f0520f1d4ad9168a47dc18bb",
+      "tokens": {
+        "canonical": 5604,
+        "markdown": 5737,
+        "plain": 5705
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1806.03125",
+      "question_id": "440faf8d0af8291d324977ad0f68c8d661fe365e",
+      "tokens": {
+        "canonical": 7994,
+        "markdown": 8127,
+        "plain": 8099
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1806.05504",
+      "question_id": "ef7212075e80bf35b7889dc8dd52fcbae0d1400a",
+      "tokens": {
+        "canonical": 5473,
+        "markdown": 5903,
+        "plain": 5875
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(8000,16000]",
+      "paper_id": "1807.07279",
+      "question_id": "17a1eff7993c47c54eddc7344e7454fbe64191cd",
+      "tokens": {
+        "canonical": 8196,
+        "markdown": 8578,
+        "plain": 8558
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1808.03738",
+      "question_id": "b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72",
+      "tokens": {
+        "canonical": 5134,
+        "markdown": 5475,
+        "plain": 5451
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1808.09029",
+      "question_id": "7bd6a6ec230e1efb27d691762cc0674237dc7967",
+      "tokens": {
+        "canonical": 4720,
+        "markdown": 5403,
+        "plain": 5375
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1808.09111",
+      "question_id": "887c6727e9f25ade61b4853a869fe712fe0b703d",
+      "tokens": {
+        "canonical": 5938,
+        "markdown": 6584,
+        "plain": 6548
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1809.00530",
+      "question_id": "5b7a4994bfdbf8882f391adf1cd2218dbc2255a0",
+      "tokens": {
+        "canonical": 6764,
+        "markdown": 7314,
+        "plain": 7278
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.00540",
+      "question_id": "2c78993524ca62bf1f525b60f2220a374d0e3535",
+      "tokens": {
+        "canonical": 4274,
+        "markdown": 4960,
+        "plain": 4934
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.01202",
+      "question_id": "a4d115220438c0ded06a91ad62337061389a6747",
+      "tokens": {
+        "canonical": 5397,
+        "markdown": 5903,
+        "plain": 5873
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.02279",
+      "question_id": "01209a3bead7c87bcdc628be2a5a26b41abde9d1",
+      "tokens": {
+        "canonical": 4569,
+        "markdown": 4972,
+        "plain": 4940
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.02279",
+      "question_id": "f7d0fa52017a642a9f70091a252857fccca31f12",
+      "tokens": {
+        "canonical": 4569,
+        "markdown": 4972,
+        "plain": 4940
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.03449",
+      "question_id": "52f9cd05d8312ae3c7a43689804bac63f7cac34b",
+      "tokens": {
+        "canonical": 5780,
+        "markdown": 6072,
+        "plain": 6036
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.03449",
+      "question_id": "d64383e39357bd4177b49c02eb48e12ba7ffd4fb",
+      "tokens": {
+        "canonical": 5780,
+        "markdown": 6072,
+        "plain": 6036
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.04267",
+      "question_id": "d9b6c61fc6d29ad399d27b931b6cb7b1117b314a",
+      "tokens": {
+        "canonical": 5711,
+        "markdown": 6014,
+        "plain": 5976
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.06537",
+      "question_id": "06cc8fcafc0880cf69a2514bb7341642b9833041",
+      "tokens": {
+        "canonical": 5578,
+        "markdown": 5808,
+        "plain": 5770
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1809.06537",
+      "question_id": "d9412dda3279729e95fcb35cbed09e61577a896e",
+      "tokens": {
+        "canonical": 5578,
+        "markdown": 5808,
+        "plain": 5770
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1810.04635",
+      "question_id": "9de2f73a3db0c695e5e0f5a3d791fdc370b1df6e",
+      "tokens": {
+        "canonical": 4422,
+        "markdown": 4673,
+        "plain": 4643
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1810.04635",
+      "question_id": "e0122fc7b0143d5cbcda2120be87a012fb987627",
+      "tokens": {
+        "canonical": 4422,
+        "markdown": 4673,
+        "plain": 4643
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(6000,8000]",
+      "paper_id": "1810.05241",
+      "question_id": "b2ecfd5480a2a4be98730e2d646dfb84daedab17",
+      "tokens": {
+        "canonical": 6270,
+        "markdown": 6731,
+        "plain": 6691
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1810.12091",
+      "question_id": "9b4dc790e4ff49562992aae4fad3a38621fadd8b",
+      "tokens": {
+        "canonical": 6150,
+        "markdown": 6300,
+        "plain": 6272
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1810.12196",
+      "question_id": "18942ab8c365955da3fd8fc901dfb1a3b65c1be1",
+      "tokens": {
+        "canonical": 4870,
+        "markdown": 5080,
+        "plain": 5052
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(6000,8000]",
+      "paper_id": "1811.00147",
+      "question_id": "b06512c17d99f9339ffdab12cedbc63501ff527e",
+      "tokens": {
+        "canonical": 6248,
+        "markdown": 6908,
+        "plain": 6884
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1811.00147",
+      "question_id": "fd8e23947095fe2230ffe1a478945829b09c8c95",
+      "tokens": {
+        "canonical": 6248,
+        "markdown": 6908,
+        "plain": 6884
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(8000,16000]",
+      "paper_id": "1811.05711",
+      "question_id": "0689904db9b00a814e3109fb1698086370a28fa2",
+      "tokens": {
+        "canonical": 11344,
+        "markdown": 12354,
+        "plain": 12314
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1811.08603",
+      "question_id": "114934e1a1e818630ff33ac5c4cd4be6c6f75bb2",
+      "tokens": {
+        "canonical": 5761,
+        "markdown": 6037,
+        "plain": 5997
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1901.01010",
+      "question_id": "12f7fac818f0006cf33269c9eafd41bbb8979a48",
+      "tokens": {
+        "canonical": 5702,
+        "markdown": 5957,
+        "plain": 5925
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1901.01010",
+      "question_id": "23e2971c962bb6486bc0a66ff04242170dd22a1d",
+      "tokens": {
+        "canonical": 5702,
+        "markdown": 5957,
+        "plain": 5925
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(8000,16000]",
+      "paper_id": "1901.08079",
+      "question_id": "d98847340e46ffe381992f1a594e75d3fb8d385e",
+      "tokens": {
+        "canonical": 10125,
+        "markdown": 10607,
+        "plain": 10551
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1902.09243",
+      "question_id": "c1c44fd96c3fa6e16949ae8fa453e511c6435c68",
+      "tokens": {
+        "canonical": 5819,
+        "markdown": 6009,
+        "plain": 5981
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1903.03530",
+      "question_id": "73a7acf33b26f5e9475ee975ba00d14fd06f170f",
+      "tokens": {
+        "canonical": 4707,
+        "markdown": 4927,
+        "plain": 4887
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1903.11283",
+      "question_id": "62ea141d0fb342dfb97c69b49d1c978665b93b3c",
+      "tokens": {
+        "canonical": 6199,
+        "markdown": 6595,
+        "plain": 6563
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1903.11437",
+      "question_id": "565189b672efee01d22f4fc6b73cd5287b2ee72c",
+      "tokens": {
+        "canonical": 5683,
+        "markdown": 6061,
+        "plain": 6019
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1905.07791",
+      "question_id": "06b5272774ec43ee5facfa7111033386f06cf448",
+      "tokens": {
+        "canonical": 5838,
+        "markdown": 6188,
+        "plain": 6154
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1905.10851",
+      "question_id": "49eb52b3ec0647e165a5e41488088c80a20cc78f",
+      "tokens": {
+        "canonical": 4895,
+        "markdown": 5410,
+        "plain": 5386
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1905.10851",
+      "question_id": "ce6a3ca102a5ee62e86fc7def3b20b1f10d1eb25",
+      "tokens": {
+        "canonical": 4895,
+        "markdown": 5410,
+        "plain": 5386
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1905.11268",
+      "question_id": "2c59528b6bc5b5dc28a7b69b33594b274908cca6",
+      "tokens": {
+        "canonical": 6001,
+        "markdown": 6386,
+        "plain": 6360
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1906.00346",
+      "question_id": "c4628d965983934d7a2a9797a2de6a411629d5bc",
+      "tokens": {
+        "canonical": 6236,
+        "markdown": 6498,
+        "plain": 6474
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1906.00790",
+      "question_id": "60ce4868af45753c9e124e64e518c32376f12694",
+      "tokens": {
+        "canonical": 5414,
+        "markdown": 6403,
+        "plain": 6357
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1906.01040",
+      "question_id": "27cf16bc9ef71761b9df6217f00f39f21130ce15",
+      "tokens": {
+        "canonical": 4552,
+        "markdown": 5043,
+        "plain": 5021
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1906.07662",
+      "question_id": "70a1b0f9f26f1b82c14783f1b76dfb5400444aa4",
+      "tokens": {
+        "canonical": 4675,
+        "markdown": 4862,
+        "plain": 4826
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1906.07662",
+      "question_id": "fe2666ace293b4bfac3182db6d0c6f03ea799277",
+      "tokens": {
+        "canonical": 4675,
+        "markdown": 4862,
+        "plain": 4826
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(8000,16000]",
+      "paper_id": "1907.01468",
+      "question_id": "975e60535724f4149c7488699a199ba2920a062c",
+      "tokens": {
+        "canonical": 10624,
+        "markdown": 10726,
+        "plain": 10688
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1907.03060",
+      "question_id": "761de1610e934189850e8fda707dc5239dd58092",
+      "tokens": {
+        "canonical": 6566,
+        "markdown": 7186,
+        "plain": 7154
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1907.06292",
+      "question_id": "869feb7f47606105005efdb6bea1c549824baea0",
+      "tokens": {
+        "canonical": 4798,
+        "markdown": 5340,
+        "plain": 5312
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(8000,16000]",
+      "paper_id": "1908.01294",
+      "question_id": "f697d00a82750b14376fe20a5a2b249e98bebe9b",
+      "tokens": {
+        "canonical": 9396,
+        "markdown": 9996,
+        "plain": 9954
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.04042",
+      "question_id": "79413ff5d98957c31866f22179283902650b5bb6",
+      "tokens": {
+        "canonical": 4500,
+        "markdown": 4705,
+        "plain": 4681
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1908.05441",
+      "question_id": "3321d8d0e190d25958e5bfe0f3438b5c2ba80fd1",
+      "tokens": {
+        "canonical": 7959,
+        "markdown": 9051,
+        "plain": 9023
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.05828",
+      "question_id": "567dc9bad8428ea9a2658c88203a0ed0f8da0dc3",
+      "tokens": {
+        "canonical": 4282,
+        "markdown": 4735,
+        "plain": 4695
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.06264",
+      "question_id": "0af16b164db20d8569df4ce688d5a62c861ace0b",
+      "tokens": {
+        "canonical": 4537,
+        "markdown": 4750,
+        "plain": 4720
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.06264",
+      "question_id": "dd09db5eb321083dba16c2550676e60682f9a0cd",
+      "tokens": {
+        "canonical": 4537,
+        "markdown": 4750,
+        "plain": 4720
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1908.06267",
+      "question_id": "545e92833b0ad4ba32eac5997edecf97a366a244",
+      "tokens": {
+        "canonical": 6217,
+        "markdown": 6417,
+        "plain": 6387
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.07195",
+      "question_id": "c262d3d1c5a8b6fef6b594d5eee86bc2b09e3baf",
+      "tokens": {
+        "canonical": 5193,
+        "markdown": 5726,
+        "plain": 5690
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1908.08345",
+      "question_id": "53014cfb506f6fffb22577bf580ae6f4d5317ce5",
+      "tokens": {
+        "canonical": 6506,
+        "markdown": 7149,
+        "plain": 7103
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.08717",
+      "question_id": "2da4c3679111dd92a1d0869dae353ebe5989dfd2",
+      "tokens": {
+        "canonical": 5357,
+        "markdown": 5617,
+        "plain": 5581
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.09246",
+      "question_id": "15e481e668114e4afe0c78eefb716ffe1646b494",
+      "tokens": {
+        "canonical": 5580,
+        "markdown": 5867,
+        "plain": 5837
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.10084",
+      "question_id": "4944cd597b836b62616a4e37c045ce48de8c82ca",
+      "tokens": {
+        "canonical": 5713,
+        "markdown": 6279,
+        "plain": 6249
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1908.10084",
+      "question_id": "7f207549c75f5c4388efc15ed28822672b845663",
+      "tokens": {
+        "canonical": 5713,
+        "markdown": 6279,
+        "plain": 6249
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.00015",
+      "question_id": "5c5aeee83ea3b34f5936404f5855ccb9869356c1",
+      "tokens": {
+        "canonical": 7859,
+        "markdown": 8892,
+        "plain": 8828
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.00326",
+      "question_id": "93beae291b455e5d3ecea6ac73b83632a3ae7ec7",
+      "tokens": {
+        "canonical": 5893,
+        "markdown": 6454,
+        "plain": 6400
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.00326",
+      "question_id": "aef607d2ac46024be17b1ddd0ed3f13378c563a6",
+      "tokens": {
+        "canonical": 5893,
+        "markdown": 6454,
+        "plain": 6400
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.00512",
+      "question_id": "1ec152119cf756b16191b236c85522afeed11f59",
+      "tokens": {
+        "canonical": 6228,
+        "markdown": 6810,
+        "plain": 6760
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.01362",
+      "question_id": "c74185bced810449c5f438f11ed6a578d1e359b4",
+      "tokens": {
+        "canonical": 6648,
+        "markdown": 6914,
+        "plain": 6898
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.01383",
+      "question_id": "126ff22bfcc14a2f7e1a06a91ba7b646003e9cf0",
+      "tokens": {
+        "canonical": 5224,
+        "markdown": 5806,
+        "plain": 5760
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.02304",
+      "question_id": "03c967763e51ef2537793db7902e2c9c17e43e95",
+      "tokens": {
+        "canonical": 7066,
+        "markdown": 7394,
+        "plain": 7352
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.03135",
+      "question_id": "220d11a03897d85af91ec88a9b502815c7d2b6f3",
+      "tokens": {
+        "canonical": 4086,
+        "markdown": 4306,
+        "plain": 4290
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.03135",
+      "question_id": "22815878083ebd2f9e08bc33a5e733063dac7a0f",
+      "tokens": {
+        "canonical": 4086,
+        "markdown": 4306,
+        "plain": 4290
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.03405",
+      "question_id": "bc31a3d2f7c608df8c019a64d64cb0ccc5669210",
+      "tokens": {
+        "canonical": 5737,
+        "markdown": 6620,
+        "plain": 6590
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.03582",
+      "question_id": "ae7c93646aa5f3206cd759904965b4d484d12f83",
+      "tokens": {
+        "canonical": 6335,
+        "markdown": 6748,
+        "plain": 6712
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.03582",
+      "question_id": "d1ec42b2b5a3c956ff528543636e024bfde5e5ba",
+      "tokens": {
+        "canonical": 6335,
+        "markdown": 6748,
+        "plain": 6712
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.06200",
+      "question_id": "e3a2d8886f03e78ed5e138df870f48635875727e",
+      "tokens": {
+        "canonical": 6040,
+        "markdown": 6394,
+        "plain": 6362
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.07575",
+      "question_id": "af34051bf3e628c1e2a00b110bb84e5f018b419f",
+      "tokens": {
+        "canonical": 7456,
+        "markdown": 7914,
+        "plain": 7872
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.08089",
+      "question_id": "b66c9a4021b6c8529cac1a2b54dacd8ec79afa5f",
+      "tokens": {
+        "canonical": 5819,
+        "markdown": 6835,
+        "plain": 6795
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.09551",
+      "question_id": "54830abe73fef4e629a36866ceeeca10214bd2c8",
+      "tokens": {
+        "canonical": 6350,
+        "markdown": 6619,
+        "plain": 6585
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(6000,8000]",
+      "paper_id": "1909.10012",
+      "question_id": "d4db7df65aa4ece63e1de813e5ce98ce1b4dbe7f",
+      "tokens": {
+        "canonical": 6777,
+        "markdown": 7340,
+        "plain": 7302
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.11687",
+      "question_id": "efe9bad55107a6be7704ed97ecce948a8ca7b1d2",
+      "tokens": {
+        "canonical": 5002,
+        "markdown": 5416,
+        "plain": 5386
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.13104",
+      "question_id": "1e775cf30784e6b1c2b573294a82e145a3f959bb",
+      "tokens": {
+        "canonical": 4028,
+        "markdown": 4141,
+        "plain": 4119
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1909.13104",
+      "question_id": "21548433abd21346659505296fb0576e78287a74",
+      "tokens": {
+        "canonical": 4028,
+        "markdown": 4141,
+        "plain": 4119
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.01863",
+      "question_id": "abe2393415e533cb06311e74ed1c5674cff8571f",
+      "tokens": {
+        "canonical": 5985,
+        "markdown": 6548,
+        "plain": 6508
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.06036",
+      "question_id": "1d197cbcac7b3f4015416f0152a6692e881ada6c",
+      "tokens": {
+        "canonical": 5673,
+        "markdown": 6218,
+        "plain": 6178
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.07601",
+      "question_id": "c6a0b9b5dabcefda0233320dd1548518a0ae758e",
+      "tokens": {
+        "canonical": 5301,
+        "markdown": 5660,
+        "plain": 5630
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1910.08293",
+      "question_id": "357eb9f0c07fa45e482d998a8268bd737beb827f",
+      "tokens": {
+        "canonical": 7233,
+        "markdown": 7715,
+        "plain": 7649
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.09982",
+      "question_id": "df5a4505edccc0ee11349ed6e7958cf6b84c9ed4",
+      "tokens": {
+        "canonical": 4245,
+        "markdown": 4605,
+        "plain": 4531
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.12574",
+      "question_id": "893ec40b678a72760b6802f6abf73b8f487ae639",
+      "tokens": {
+        "canonical": 5822,
+        "markdown": 6041,
+        "plain": 6019
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.12574",
+      "question_id": "afb77b11da41cd0edcaa496d3f634d18e48d7168",
+      "tokens": {
+        "canonical": 5822,
+        "markdown": 6041,
+        "plain": 6019
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1910.12795",
+      "question_id": "223dc2b9ea34addc0f502003c2e1c1141f6b36a7",
+      "tokens": {
+        "canonical": 6902,
+        "markdown": 7260,
+        "plain": 7220
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.14076",
+      "question_id": "a712718e6596ba946f29a99838d82f95b9ebb1ce",
+      "tokens": {
+        "canonical": 4201,
+        "markdown": 4482,
+        "plain": 4462
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.14076",
+      "question_id": "dfca00be3284cc555a6a4eac4831471fb1f5875b",
+      "tokens": {
+        "canonical": 4201,
+        "markdown": 4482,
+        "plain": 4462
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.14537",
+      "question_id": "186b7978ee33b563a37139adff1da7d51a60f581",
+      "tokens": {
+        "canonical": 5155,
+        "markdown": 5521,
+        "plain": 5491
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1910.14537",
+      "question_id": "709feae853ec0362d4e883db8af41620da0677fe",
+      "tokens": {
+        "canonical": 5155,
+        "markdown": 5521,
+        "plain": 5491
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1910.14599",
+      "question_id": "af5730d82535464cedfa707a03415ac2e7a21295",
+      "tokens": {
+        "canonical": 6663,
+        "markdown": 7326,
+        "plain": 7270
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.00841",
+      "question_id": "3c3807f226ba72fc41f59f0338f12a49a0c35605",
+      "tokens": {
+        "canonical": 5280,
+        "markdown": 5777,
+        "plain": 5739
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.00841",
+      "question_id": "c70bafc35e27be9d1efae60596bc0dd390c124c0",
+      "tokens": {
+        "canonical": 5280,
+        "markdown": 5777,
+        "plain": 5739
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.01371",
+      "question_id": "051df74dc643498e95d16e58851701628fdfd43e",
+      "tokens": {
+        "canonical": 4821,
+        "markdown": 5179,
+        "plain": 5151
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.01371",
+      "question_id": "33554065284110859a8ea3ca7346474ab2cab100",
+      "tokens": {
+        "canonical": 4821,
+        "markdown": 5179,
+        "plain": 5151
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.02855",
+      "question_id": "72f7ef55e150e16dcf97fe443aff9971a32414ef",
+      "tokens": {
+        "canonical": 5736,
+        "markdown": 6132,
+        "plain": 6078
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.02855",
+      "question_id": "b5bc34e1e381dbf972d0b594fe8c66ff75305d71",
+      "tokens": {
+        "canonical": 5736,
+        "markdown": 6132,
+        "plain": 6078
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "1911.10049",
+      "question_id": "603fee7314fa65261812157ddfc2c544277fcf90",
+      "tokens": {
+        "canonical": 4615,
+        "markdown": 5043,
+        "plain": 5021
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "1912.00667",
+      "question_id": "3941401a182a3d6234894a5c8a75d48c6116c45c",
+      "tokens": {
+        "canonical": 6732,
+        "markdown": 7095,
+        "plain": 7063
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1912.00667",
+      "question_id": "bc730e4d964b6a66656078e2da130310142ab641",
+      "tokens": {
+        "canonical": 6732,
+        "markdown": 7095,
+        "plain": 7063
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.00903",
+      "question_id": "e831041d50f3922265330fcbee5a980d0e2586dd",
+      "tokens": {
+        "canonical": 4694,
+        "markdown": 5395,
+        "plain": 5355
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.01214",
+      "question_id": "5eda469a8a77f028d0c5f1acd296111085614537",
+      "tokens": {
+        "canonical": 5530,
+        "markdown": 6002,
+        "plain": 5966
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.01214",
+      "question_id": "f5e6f43454332e0521a778db0b769481e23e7682",
+      "tokens": {
+        "canonical": 5530,
+        "markdown": 6002,
+        "plain": 5966
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.01772",
+      "question_id": "5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde",
+      "tokens": {
+        "canonical": 4159,
+        "markdown": 4347,
+        "plain": 4315
+      }
+    },
+    {
+      "answer_type": "unanswerable",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.03627",
+      "question_id": "b1a068c1050e2bed12d5c9550c73e59cd5b1f78d",
+      "tokens": {
+        "canonical": 5169,
+        "markdown": 5734,
+        "plain": 5704
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.03804",
+      "question_id": "f318a2851d7061f05a5b32b94251f943480fbd15",
+      "tokens": {
+        "canonical": 4786,
+        "markdown": 5059,
+        "plain": 5029
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1912.04961",
+      "question_id": "99e78c390932594bd833be0f5c890af5c605d808",
+      "tokens": {
+        "canonical": 6524,
+        "markdown": 6861,
+        "plain": 6827
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.06262",
+      "question_id": "9a8b9ea3176d30da2453cac6e9347737c729a538",
+      "tokens": {
+        "canonical": 4967,
+        "markdown": 5538,
+        "plain": 5512
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.08960",
+      "question_id": "509af1f11bd6f3db59284258e18fdfebe86cae47",
+      "tokens": {
+        "canonical": 4651,
+        "markdown": 5097,
+        "plain": 5071
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "1912.08960",
+      "question_id": "50e80cfa84200717921840fddcf3b051a9216ad8",
+      "tokens": {
+        "canonical": 4651,
+        "markdown": 5097,
+        "plain": 5071
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "1912.10011",
+      "question_id": "79a44a68bb57b375d8a57a0a7f522d33476d9f33",
+      "tokens": {
+        "canonical": 6905,
+        "markdown": 7271,
+        "plain": 7231
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(8000,16000]",
+      "paper_id": "1912.13337",
+      "question_id": "5bb3c27606c59d73fd6944ba7382096de4fa58d8",
+      "tokens": {
+        "canonical": 9327,
+        "markdown": 9948,
+        "plain": 9904
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(8000,16000]",
+      "paper_id": "1912.13337",
+      "question_id": "8de9f14c7c4f37ab103bc8a639d6d80ade1bc27b",
+      "tokens": {
+        "canonical": 9327,
+        "markdown": 9948,
+        "plain": 9904
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2001.01269",
+      "question_id": "0d34c0812f1e69ea33f76ca8c24c23b0415ebc8d",
+      "tokens": {
+        "canonical": 5119,
+        "markdown": 5324,
+        "plain": 5294
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2001.01269",
+      "question_id": "73e83c54251f6a07744413ac8b8bed6480b2294f",
+      "tokens": {
+        "canonical": 5119,
+        "markdown": 5324,
+        "plain": 5294
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(8000,16000]",
+      "paper_id": "2001.02284",
+      "question_id": "ee417fea65f9b1029455797671da0840c8c1abbe",
+      "tokens": {
+        "canonical": 8454,
+        "markdown": 8943,
+        "plain": 8903
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "2001.07820",
+      "question_id": "395b61d368e8766014aa960fde0192e4196bcb85",
+      "tokens": {
+        "canonical": 6098,
+        "markdown": 6339,
+        "plain": 6311
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2001.07820",
+      "question_id": "4ef11518b40cc55d86c485f14e24732123b0d907",
+      "tokens": {
+        "canonical": 6098,
+        "markdown": 6339,
+        "plain": 6311
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2001.08868",
+      "question_id": "2c947447d81252397839d58c75ebcc71b34379b5",
+      "tokens": {
+        "canonical": 7076,
+        "markdown": 7488,
+        "plain": 7446
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2002.01207",
+      "question_id": "48bd71477d5f89333fa7ce5c4556e4d950fb16ed",
+      "tokens": {
+        "canonical": 7045,
+        "markdown": 7368,
+        "plain": 7332
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2002.01207",
+      "question_id": "db72a78a7102b5f0e75a4d9e1a06a3c2e7aabb21",
+      "tokens": {
+        "canonical": 7045,
+        "markdown": 7368,
+        "plain": 7332
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(8000,16000]",
+      "paper_id": "2002.01984",
+      "question_id": "e807d347742b2799bc347c0eff19b4c270449fee",
+      "tokens": {
+        "canonical": 9692,
+        "markdown": 10258,
+        "plain": 10180
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "2002.03407",
+      "question_id": "10d450960907091f13e0be55f40bcb96f44dd074",
+      "tokens": {
+        "canonical": 5066,
+        "markdown": 5217,
+        "plain": 5197
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2002.03407",
+      "question_id": "c21b87c97d1afac85ece2450ee76d01c946de668",
+      "tokens": {
+        "canonical": 5066,
+        "markdown": 5217,
+        "plain": 5197
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(4000,6000]",
+      "paper_id": "2002.04095",
+      "question_id": "f8da63df16c4c42093e5778c01a8e7e9b270142e",
+      "tokens": {
+        "canonical": 5020,
+        "markdown": 5146,
+        "plain": 5124
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2002.07306",
+      "question_id": "d01c51155e4719bf587d114bcd403b273c77246f",
+      "tokens": {
+        "canonical": 5365,
+        "markdown": 5728,
+        "plain": 5686
+      }
+    },
+    {
+      "answer_type": "free_form",
+      "length_band": "(4000,6000]",
+      "paper_id": "2002.07306",
+      "question_id": "f9aa055bf73185ba939dfb03454384810eb17ad1",
+      "tokens": {
+        "canonical": 5365,
+        "markdown": 5728,
+        "plain": 5686
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2002.12612",
+      "question_id": "d7644c674887ca9708eb12107acd964ae53b216d",
+      "tokens": {
+        "canonical": 6679,
+        "markdown": 7208,
+        "plain": 7180
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(16000,infinity)",
+      "paper_id": "2003.03014",
+      "question_id": "d41e20ec716b5904a272938e5a8f5f3f15a7779e",
+      "tokens": {
+        "canonical": 17319,
+        "markdown": 19055,
+        "plain": 18977
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2003.03106",
+      "question_id": "6b53e1f46ae4ba9b75117fc6e593abded89366be",
+      "tokens": {
+        "canonical": 6219,
+        "markdown": 6562,
+        "plain": 6522
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "2003.04642",
+      "question_id": "9ecde59ffab3c57ec54591c3c7826a9188b2b270",
+      "tokens": {
+        "canonical": 6636,
+        "markdown": 7105,
+        "plain": 7057
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(16000,infinity)",
+      "paper_id": "2003.04866",
+      "question_id": "71b1af123fe292fd9950b8439db834212f0b0e32",
+      "tokens": {
+        "canonical": 21280,
+        "markdown": 22879,
+        "plain": 22839
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2003.08385",
+      "question_id": "787c4d4628eac00dbceb1c96020bff0090edca46",
+      "tokens": {
+        "canonical": 5029,
+        "markdown": 5691,
+        "plain": 5623
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2003.11563",
+      "question_id": "64af7f5c109ed10eda4fb1b70ecda21e6d5b96c8",
+      "tokens": {
+        "canonical": 5912,
+        "markdown": 6265,
+        "plain": 6227
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2004.01853",
+      "question_id": "ed2eb4e54b641b7670ab5a7060c7b16c628699ab",
+      "tokens": {
+        "canonical": 6827,
+        "markdown": 7229,
+        "plain": 7183
+      }
+    },
+    {
+      "answer_type": "mixed",
+      "length_band": "(6000,8000]",
+      "paper_id": "2004.02192",
+      "question_id": "59e58c6fc63cf5b54b632462465bfbd85b1bf3dd",
+      "tokens": {
+        "canonical": 6973,
+        "markdown": 7230,
+        "plain": 7188
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(6000,8000]",
+      "paper_id": "2004.02192",
+      "question_id": "b3de9357c569fb1454be8f2ac5fcecaea295b967",
+      "tokens": {
+        "canonical": 6973,
+        "markdown": 7230,
+        "plain": 7188
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2004.03354",
+      "question_id": "16535db1d73a9373ffe9d6eedaa2369cefd91ac4",
+      "tokens": {
+        "canonical": 5122,
+        "markdown": 5651,
+        "plain": 5595
+      }
+    },
+    {
+      "answer_type": "yes_no",
+      "length_band": "(4000,6000]",
+      "paper_id": "2004.04721",
+      "question_id": "0737954caf66f2b4c898b356d2a3c43748b9706b",
+      "tokens": {
+        "canonical": 5538,
+        "markdown": 6055,
+        "plain": 5999
+      }
+    },
+    {
+      "answer_type": "extractive",
+      "length_band": "(4000,6000]",
+      "paper_id": "2004.04721",
+      "question_id": "73906462bd3415f23d6378590a5ba28709b17605",
+      "tokens": {
+        "canonical": 5538,
+        "markdown": 6055,
+        "plain": 5999
+      }
+    }
+  ],
+  "seed": 20261206,
+  "split": "dev"
+}
